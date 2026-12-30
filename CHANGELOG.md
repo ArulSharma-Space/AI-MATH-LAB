@@ -9,4 +9,6 @@
 - Added frozen Round 2 audit documents and the complete external Gate 2 bundle under `verification_reports/`.
 - Reorganised into the layout described in README §2.
 - T2₆: 13-gate circuit (Lean-checked); exact value not certifiable here (timing probes), recorded as a CONJECTURE. Padding lemma proof added.
+- Added ROADMAP_90_DAYS.md (13-week task list to 2027-03-29).
+- Added python/cube_resume.py (resumable cube runner; kill-and-resume and SAT-detection tests in experiments/2026-12-30_cube_resume_test/). Started the T2_6 s = 10 run (roadmap weeks 2-4).
 - Added `verification_reports/03b_round2_gate3_external/` (the Gate 3 research report from the other chat) and `verification_reports/05_T2_5_independent_check/` (an independent check of C(T2₅) = 10). No claim status changed; proposed registry notes are in 05's REPORT.md §6, including C(T2₆) ≥ 12 from Lemma 1, which would leave only s = 12 open for T2₆.
