@@ -14,3 +14,14 @@ Updated 2026-12-30 ~09:00 UTC by Claude (thread "Run the 90-day research plan").
 - **Deliberately not done:** Q1 lower bounds; any P vs NP attempt; contacting anyone (GitHub mirror made at Arul's request, private); paper writing.
 - **Next task:** C(T2_6) certification is out of reach with this encoding and 4 cores (hard cubes > 15 min, 610 per size, two sizes). Options: read L-006 first; stronger proved-complete symmetry breaking; or stop here. No other new-theorem candidate is on the table (see verification_reports/03_round2_gate3/12).
 - **Continuation prompt:** "Continue AI-MATH-LAB from research_state.md. Keep originals and gate files unchanged; use the 9 labels; no P vs NP claims."
+
+## Addendum ~13:20 UTC (claude.ai chat; independent check, pull request `claude/t2-5-independent-check-and-gate3-report`)
+
+- **Added:** `verification_reports/05_T2_5_independent_check/` and `verification_reports/03b_round2_gate3_external/`. No claim status changed.
+- **Findings for this registry (proposals in 05/REPORT.md §6):**
+  1. The certified CNFs (s = 7, 8, 9 base, 10) are byte-identical to `circ_fixed.py`'s, so the completeness proof in 05 §2.2 covers them. 800/800 rewritten T2_5 circuits are accepted by the real CNF, and the 16-cube split for s = 9 covers every case.
+  2. Lemma 1 (gate elimination) gives C(T2_n) >= C(T2_{n-1}) + 2. With LAB-Q2-01 this yields **C(T2_6) >= 12**, so only s = 12 is open for LAB-Q2-02, not s = 11 and 12.
+  3. The C5 comment in `circ_fixed.py` / `circ_gate2.py` says "<" where the code requires "≤". This is documentation only.
+  4. `rup_check.py` (02b) falsely rejects glucose-family DRUP proofs unless deletions are ignored. 02b's own CaDiCaL-based certificates are unaffected.
+  5. The s = 8 and s = 9 DRAT proofs are not in Git (one is outside Git, the others deleted), so those checks rest on logs until regenerated.
+- **Next (optional):** a human reads Lemma 1 and 05 §2.2; or run the pilot command in 05 §4 (re-certifies s <= 7 with a second toolchain).

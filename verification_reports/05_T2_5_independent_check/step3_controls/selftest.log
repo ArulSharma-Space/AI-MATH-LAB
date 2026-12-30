@@ -1,0 +1,12 @@
+PASS  repo 10-gate T2_5 circuit: correct on all 32 inputs; structure valid
+PASS  last gate table changed: wrong value at input 7
+PASS  gate 13 left dead: dead gate
+PASS  gate 4 made degenerate: gate 4: degenerate table (0, 0, 1, 1)
+PASS  pair written in the wrong order: gate 2: bad input pair [4, 2]
+PASS  cadical153: T2_4 s=6, full proof: deletions honoured: empty clause reached by propagation after lemma 33722; rat=0 deletions=31848
+PASS  cadical153: same proof, last 60% of lemmas removed: rejected with deletions honoured (proof ended without the empty clause; lemmas=13501) and ignored (proof ended without the empty clause; lemmas=13501)
+PASS  cadical153: same proof against the s=7 CNF (satisfiable): rejected with deletions honoured (lemma 1 is neither RUP nor RAT: [231]...) and ignored (lemma 1 is neither RUP nor RAT: [231]...)
+PASS  glucose4: T2_4 s=6, full proof: deletions ignored (sound; honoured check said: lemma 8 is neither RUP nor RAT: [125, -212, -211, -156, -158): empty clause reached by propagation afte
+PASS  glucose4: same proof, last 60% of lemmas removed: rejected with deletions honoured (proof ended without the empty clause; lemmas=11350) and ignored (proof ended without the empty clause; lemmas=11350)
+PASS  glucose4: same proof against the s=7 CNF (satisfiable): rejected with deletions honoured (lemma 1 is neither RUP nor RAT: [175, 213, -211]...) and ignored (lemma 1 is neither RUP nor RAT: [175, 213, -211]..
+SELFTEST PASS

@@ -1,0 +1,5 @@
+start 2026-12-30T12:49:52Z
+cadical153_s6 start 2026-12-30T12:49:52Z end 2026-12-30T12:49:53Z exit 124 wall 0.5s -> UNKNOWN: no answer within 0.5 s (exit 124); vars=None clauses=None cnf_sha256= solve_s=None
+end 2026-12-30T12:49:53Z
+T2_4: per-size status {6: 'OPEN'}
+certified UNSAT sizes: []; open sizes: [6]; sizes not run: [1, 2, 3, 4, 5]
