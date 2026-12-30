@@ -1,14 +1,14 @@
 /-!
 # AI-MATH-LAB / lean / T2Circuits.lean   (new work, 2026-12-30)
 
-Claim IDs: LAB-LEAN-01 (C(T2_4) ≤ 7), LAB-LEAN-02 (C(T2_5) ≤ 10).
+Claim IDs: LAB-LEAN-01 (C(T2_4) ≤ 7), LAB-LEAN-02 (C(T2_5) ≤ 10), LAB-LEAN-03 (C(T2_6) ≤ 13).
 
 What this file proves, and what it does NOT prove:
 * It defines B2 circuits (every gate is an arbitrary 2-input Boolean function given by its
   4-entry truth table) and their evaluation, and checks by kernel `decide` that two explicit
   circuits, found by the SAT experiment `experiments/2026-12-30_T2_5_exact/`, compute
   T2_n(x) = [x_1 + … + x_n ≥ 2] on every input, and are well-formed (each gate reads earlier nodes).
-* That gives FORMALLY VERIFIED **upper bounds** C(T2_4) ≤ 7 and C(T2_5) ≤ 10.
+* That gives FORMALLY VERIFIED **upper bounds** C(T2_4) ≤ 7, C(T2_5) ≤ 10 and C(T2_6) ≤ 13.
 * It does NOT prove any lower bound. The lower bounds come from DRAT-checked SAT runs plus a
   hand proof that the encoding is complete (verification_reports/02_round2_gate2/04 §7); those are not formalised here.
 * No Mathlib, no `sorry`, no `native_decide`. `#print axioms` output is recorded below by the build log.
@@ -65,9 +65,21 @@ theorem c5_size : c5.length = 10 := by decide
 theorem c5_wf : wellFormed 5 c5 = true := by decide
 theorem c5_correct : ∀ x, x < 32 → evalCirc 5 c5 x = T2 5 x := by decide
 
+-- From experiments/2026-12-30_T2_6_exact/T2_6_s13.json (n = 6, s = 13 SAT; output not negated)
+def c6 : List Gate :=
+  [G 0 1 false false true, G 3 4 true true true, G 3 4 true true false, G 5 7 true true false,
+   G 5 8 true true true, G 6 9 true true true, G 2 11 true true false, G 0 12 true false false,
+   G 1 13 true false false, G 2 11 true true true, G 10 11 true true false, G 14 15 true true false,
+   G 16 17 true true true]
+
+theorem c6_size : c6.length = 13 := by decide
+theorem c6_wf : wellFormed 6 c6 = true := by decide
+theorem c6_correct : ∀ x, x < 64 → evalCirc 6 c6 x = T2 6 x := by decide
+
 /-- Sanity check that T2 is not trivially true/false (guards against a vacuous definition). -/
 theorem T2_sanity : T2 5 0 = false ∧ T2 5 1 = false ∧ T2 5 3 = true ∧ T2 5 31 = true := by decide
 
 #print axioms c4_correct
 #print axioms c5_correct
 #print axioms c5_wf
+#print axioms c6_correct

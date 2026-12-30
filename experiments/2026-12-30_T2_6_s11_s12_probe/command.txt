@@ -1,0 +1,4 @@
+python3 -I python/t2_exact.py 6 11 /tmp/t2_6 <cadical> <drat-trim> 1   # writes CNF only (sha256 bee88f34…376e)
+python3 -I python/t2_exact.py 6 12 /tmp/t2_6 <cadical> <drat-trim> 1   # writes CNF only (sha256 6cafc682…5887)
+python3 -I python/cube_run2.py /tmp/t2_6/T2_6_s12.cnf 6 /tmp/p12 <cadical> <drat-trim> 2 900 every:122
+python3 -I python/cube_run2.py /tmp/t2_6/T2_6_s11.cnf 6 /tmp/p11 <cadical> <drat-trim> 1 900 every:244

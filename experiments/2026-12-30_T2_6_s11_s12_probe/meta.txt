@@ -1,0 +1,7 @@
+2026-12-30 08:40-08:58 UTC. TIMING PROBE ONLY; proves nothing about T2_6. Stopped by hand at 08:58 after the result was clear.
+s = 12: 2 cubes tried (i = 0, 122), both TIMEOUT at 900 s.
+s = 11: cube 0 TIMEOUT at 900 s; cube 366 UNSAT VERIFIED in 0.3 s.
+Compare s = 10 (2026-12-30_T2_6_cube_probe): the hard cubes took ~5 min each.
+Conclusion: hard cubes at s = 11, 12 take well over 15 min each with 610 cubes per size. A full certificate of C(T2_6) = 13
+looks like hundreds to thousands of CPU-hours with this encoding: not feasible in this environment. It would need stronger
+symmetry breaking (each new rule proved complete), deeper cubing, or a cluster. Consistent with literature L-005.

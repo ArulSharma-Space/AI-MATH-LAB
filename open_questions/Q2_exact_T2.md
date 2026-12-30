@@ -9,3 +9,4 @@
 | 2026-12-30 | n = 6: s = 10 probe interrupted after 46 min, no answer | experiments/2026-12-30_T2_6_probe/ |
 | 2026-12-30 07:58 | n = 5: **C(T2_5) = 10 certified** (s = 9 by cube-and-conquer, 16/16 DRAT VERIFIED). Reproduction of a known value. | experiments/2026-12-30_T2_5_cubes/ |
 | 2026-12-30 08:33 | n = 6: literature still shows no certified value (L-003 lists 13 unproven; L-006 not read). Timing probe for s = 10: ~14 h on 4 cores just to confirm >= 11. s = 12 likely days or more. | experiments/2026-12-30_T2_6_cube_probe/ |
+| 2026-12-30 09:00 | n = 6: 13-gate circuit found and Lean-checked. Lower-bound runs at s = 11, 12 judged infeasible here (probe). C(T2_6) = 13 stays a CONJECTURE. | claims LAB-Q2-02 |

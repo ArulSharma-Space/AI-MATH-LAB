@@ -108,3 +108,24 @@
   status: PROVED
   status_note: "computer-assisted lower bound (DRAT proofs were checked, then deleted for size; regenerable); upper bound FORMALLY VERIFIED. KNOWN RESULT in value: Knuth computed all 5-input costs (L-001, not opened). Matches the unproven entry 10 in L-003. Not new."
   history: ["2026-12-30 05:45: INCOMPLETE (s=9 run interrupted)", "2026-12-30 07:58: PROVED computer-assisted (cube-and-conquer, 16/16 VERIFIED)"]
+
+- id: LAB-LEAN-03
+  statement: "The explicit 13-gate circuit c6 in lean/T2Circuits.lean is well-formed and computes T2_6 on all 64 inputs; hence C(T2_6) <= 13."
+  evidence: [{type: formal, path: lean/T2Circuits.lean}, {type: computation, path: experiments/2026-12-30_T2_6_exact/}]
+  status: FORMALLY VERIFIED
+  status_note: "13 = 3n - 5, a classical upper bound; KNOWN in value. Mutation (last gate table changed) makes decide fail."
+  history: ["2026-12-30: FORMALLY VERIFIED"]
+
+- id: LAB-PROOF-01
+  statement: "Padding lemma: a B2 circuit of size s >= 1 for f gives one of size exactly s + 2 (proofs/padding_lemma.md)."
+  status: PROVED
+  status_note: "two-line hand proof; elementary and surely folklore (KNOWN RESULT in spirit); not formalised; not independently reviewed."
+  history: ["2026-12-30: PROVED"]
+
+- id: LAB-Q2-02
+  statement: "C(T2_6) = 13 over B2."
+  dependencies: [LAB-LEAN-03, LAB-PROOF-01]
+  evidence: [{type: computation, path: experiments/2026-12-30_T2_6_s11_s12_probe/, note: "timing probe only"}]
+  status: CONJECTURE
+  status_note: "Upper bound 13 FORMALLY VERIFIED. Lower bound needs s = 11 and s = 12 UNSAT; probes show this is out of reach here (hard cubes > 15 min each, 610 cubes per size). Proven lower bound is only Schnorr's 2n - 3 = 9 (11 claimed, unrefereed, L-003). Not POTENTIALLY NEW: literature L-006 unread."
+  history: ["2026-12-30: CONJECTURE"]

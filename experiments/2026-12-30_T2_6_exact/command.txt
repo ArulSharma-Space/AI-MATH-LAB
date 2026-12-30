@@ -1,0 +1,1 @@
+python3 -I python/t2_exact.py 6 13 /tmp/t2_6 <cadical> <drat-trim> 3000

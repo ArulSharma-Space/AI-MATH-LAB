@@ -8,3 +8,4 @@
 - Literature register started (Knuth's 5-input computation; aristk/boolean-circuits table).
 - Added frozen Round 2 audit documents and the complete external Gate 2 bundle under `verification_reports/`.
 - Reorganised into the layout described in README §2.
+- T2₆: 13-gate circuit (Lean-checked); exact value not certifiable here (timing probes), recorded as a CONJECTURE. Padding lemma proof added.

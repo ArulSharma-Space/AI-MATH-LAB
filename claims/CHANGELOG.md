@@ -8,3 +8,4 @@
 - Added verification_reports/external_gate2_bundle/ (6 files Arul uploaded from his other chat; stored unchanged). Not yet reconciled with this project's Gate 2; no claim status changed.
 - LAB-Q2-01 (C(T2_5) = 10): INCOMPLETE → PROVED computer-assisted (07:58 UTC; 16/16 cubes VERIFIED). Value already known (Knuth).
 - 08:35 UTC: T2_6 timing probe (5 of 610 cubes) recorded; full s = 10 run estimated at ~14 h on 4 cores. No claim status changed.
+- 09:00 UTC: new LAB-LEAN-03 (C(T2_6) <= 13, FORMALLY VERIFIED), LAB-PROOF-01 (padding lemma, PROVED), LAB-Q2-02 (C(T2_6) = 13, CONJECTURE; certification not feasible here).

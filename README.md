@@ -20,6 +20,8 @@ Maintainer: Arul Sharma (student). Most code and documents were written by an AI
 | LAB-LEAN-02 | C(T2₅) ≤ 10 | FORMALLY VERIFIED (Lean 4, upper bound) | `lean/T2Circuits.lean` |
 | LAB-Q2-00 | C(T2₅) ≥ 9 | PROVED (computer-assisted); value KNOWN (Knuth) | `experiments/2026-12-30_T2_5_exact/` |
 | LAB-Q2-01 | C(T2₅) = 10 | PROVED (computer-assisted); value KNOWN (Knuth), not new | `experiments/2026-12-30_T2_5_cubes/` |
+| LAB-LEAN-03 | C(T2₆) ≤ 13 | FORMALLY VERIFIED (Lean 4, upper bound) | `lean/T2Circuits.lean` |
+| LAB-Q2-02 | C(T2₆) = 13 | CONJECTURE (lower bound out of reach here) | `experiments/2026-12-30_T2_6_s11_s12_probe/` |
 | A-01 | Round 1 "Result A" (oracle, SPACE ⊆ SIZE) | KNOWN RESULT | `verification_reports/02*/06_*` |
 | B-01 | Round 1 "Result B" (Element Distinctness via columnsort) | PROVED, conditional on Leighton's theorem; not new | `verification_reports/01_round2_gate1/03_MATHEMATICAL_AUDIT_rev3.md` |
 

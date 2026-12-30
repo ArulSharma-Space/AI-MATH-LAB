@@ -1,0 +1,1 @@
+{"n": 6, "s": 13, "vars": 2756, "clauses": 292545, "cnf_sha256": "ab28570720eb861a63a0c4fcfe118c5c9adf0bf16b2742406ff83107eb3a08a3", "solve_wall_s": 651.3, "solver_status": "s SATISFIABLE", "output_negated": false, "independent_check": "PASS"}
