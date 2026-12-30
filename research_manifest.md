@@ -1,9 +1,10 @@
 # research_manifest.md: sha256 of every file outside original/ in this repository (see original/SHA256SUMS).
 
 - `.gitignore` adc640a4c4304ec898122ca05ddf7d6708eb09bc4ad7cdad33bb3ca3ddd3f3bc
-- `CHANGELOG.md` d2fcf6d12173692955763d12406ecee539522fba411c95bbba008a1ba4b8504d
+- `CHANGELOG.md` ae556cb4dea6bf2d5c3a8e37383b6037e23f30d30b6735cc4cdb3db2ad51ef7a
 - `CITATION.cff` 52d3febe987cda88464db78b84100e5f3fee009cf0d15ac4294f0ca69195a187
-- `README.md` adaa48956ef128c8fcedf63e8c6b768431acb66167ab1ec9829f57870dbb7bdb
+- `README.md` 10df7985a9a26c9eb6c21adebf0a55fc4029702fbc82ef9225b31c8c45eb58c1
+- `ROADMAP_90_DAYS.md` 3dd58361da9b6cbf38595145cc81a05dd86e9f371406e5224abb6b08d97818d6
 - `check.sh` 83e0fc816d4abfbcb995c409429553523a6cfd33602ac52490a7348ed241058a
 - `claims/CHANGELOG.md` e12da44e72e5206ce5ef641647a0951c7153860b5cb00636fbbfc47535446ff7
 - `claims/claims.yaml` cdd3c6ede91b69c61a06122bc8918a430cfdb975ce8ad03ccb516679017322f0
@@ -58,7 +59,7 @@
 - `python/cube_run.py` 3d7e4506bb9f3f13498236f4324b9b7ae4a74fbaff9f1c9fa55d988921ccbd89
 - `python/cube_run2.py` 3c4ea071ca5adadba1e752343c36d68802e154d1e953def462b3b0c581ce6345
 - `python/t2_exact.py` c84f8c77406e529c7e2c441646f96a3bafca9f413952e15ae38e8b2fe4a3abc7
-- `research_state.md` 4d2027cf62c45339877c629189d339942f6273f7e367b3299367f46cb830e82c
+- `research_state.md` 1b776e9fc45a295624eee6e5b4496c55d727ffe441bbc84b16b95f8f63791983
 - `verification_reports/00_MASTER_README.md` 40afe70b63014d0d4c55bb85f43e14309f286f7fa4a30c270861e3000243ef4e
 - `verification_reports/00_pre_directive_round2_audit/00_README.md` 98078ff7e7c17f8c9f1386d7641e8cec156cb557a44ee2ba05ec5fa1790d1995
 - `verification_reports/00_pre_directive_round2_audit/01_CLAIM_REGISTER.md` 9b53589939c02bd5bcd00cf6baec2f9e77b6c568af823aa645141cd44822e499

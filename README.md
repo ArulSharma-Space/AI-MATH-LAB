@@ -39,6 +39,7 @@ PROVED · FORMALLY VERIFIED · EXPERIMENTALLY TESTED · KNOWN RESULT · POTENTIA
 ├── README.md              this file
 ├── CHANGELOG.md           repository history
 ├── CITATION.cff           how to cite
+├── ROADMAP_90_DAYS.md     the 13-week task list (to 2027-03-29)
 ├── research_state.md      current task, open issues, next step
 ├── research_manifest.md   sha256 of every file outside original/
 ├── check.sh               one-command verification (stand-in for CI)

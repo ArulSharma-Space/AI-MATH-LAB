@@ -9,3 +9,4 @@
 - Added frozen Round 2 audit documents and the complete external Gate 2 bundle under `verification_reports/`.
 - Reorganised into the layout described in README §2.
 - T2₆: 13-gate circuit (Lean-checked); exact value not certifiable here (timing probes), recorded as a CONJECTURE. Padding lemma proof added.
+- Added ROADMAP_90_DAYS.md (13-week task list to 2027-03-29).
