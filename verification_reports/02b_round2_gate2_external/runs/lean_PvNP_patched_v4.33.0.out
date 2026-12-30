@@ -1,0 +1,6 @@
+'grid_lemma' does not depend on any axioms
+'t2Circuit9_size' does not depend on any axioms
+'t2Circuit9_correct' depends on axioms: [propext]
+'t2Circuit9_wellFormed' does not depend on any axioms
+'rr_core' depends on axioms: [propext, Quot.sound]
+'rr_core_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

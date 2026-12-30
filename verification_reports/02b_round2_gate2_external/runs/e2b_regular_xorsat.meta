@@ -1,0 +1,7 @@
+command: python3 -B e2b_regular_xorsat.py
+workdir: /home/claude/gate2/work/r1
+timeout_s: 900
+start_utc: 2026-12-30T01:04:46Z
+end_utc: 2026-12-30T01:04:48Z
+exit_status: 0
+wall_s: 2.2

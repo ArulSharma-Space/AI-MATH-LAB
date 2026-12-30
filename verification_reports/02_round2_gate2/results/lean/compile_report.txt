@@ -1,0 +1,62 @@
+##### Lean (version 4.33.0, commit 5da8a13c67369827303c441170d2f4051339df4c, Release)
+== PvsNP_Round1.lean exit=0 wall=1s
+   'PvsNP.Abstract.P_eq_NP_iff' does not depend on any axioms
+   'PvsNP.ED.nodup_iff_adjDistinct' depends on axioms: [propext]
+   'PvsNP.ED.injective_iff_groupPairs' does not depend on any axioms
+   'PvsNP.Columnsort.W_le' depends on axioms: [propext, Quot.sound]
+   'PvsNP.Columnsort.D_le' depends on axioms: [propext, Quot.sound]
+   'PvsNP.Columnsort.W_le_of' depends on axioms: [propext, Quot.sound]
+== PvNP.lean exit=0 wall=25s
+   
+== R1_axioms.lean exit=0 wall=1s
+   'PvsNP.Abstract.P_eq_NP_iff' does not depend on any axioms
+   'PvsNP.ED.nodup_iff_adjDistinct' depends on axioms: [propext]
+   'PvsNP.ED.injective_iff_groupPairs' does not depend on any axioms
+   'PvsNP.Columnsort.W_le' depends on axioms: [propext, Quot.sound]
+   'PvsNP.Columnsort.D_le' depends on axioms: [propext, Quot.sound]
+   'PvsNP.Columnsort.W_le_of' depends on axioms: [propext, Quot.sound]
+   'PvsNP.Columnsort.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PvsNP.Columnsort.shrink' depends on axioms: [propext, Quot.sound]
+   'PvsNP.Columnsort.D_base' depends on axioms: [propext, Quot.sound]
+   'PvsNP.Columnsort.D_step' depends on axioms: [propext, Quot.sound]
+   'PvsNP.Columnsort.W_base' depends on axioms: [propext, Quot.sound]
+   'PvsNP.Columnsort.W_step' depends on axioms: [propext, Quot.sound]
+   'PvsNP.Columnsort.D_mono' depends on axioms: [propext, Quot.sound]
+   'PvsNP.Columnsort.pred_mul_add' depends on axioms: [propext]
+== PvNP_axioms.lean exit=0 wall=25s
+   'grid_lemma' does not depend on any axioms
+   't2Circuit9_size' does not depend on any axioms
+   't2Circuit9_correct' depends on axioms: [propext]
+   'rr_core' depends on axioms: [propext, Quot.sound]
+   'rr_core_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+##### Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+== PvsNP_Round1.lean exit=0 wall=1s
+   'PvsNP.Abstract.P_eq_NP_iff' does not depend on any axioms
+   'PvsNP.ED.nodup_iff_adjDistinct' depends on axioms: [propext]
+   'PvsNP.ED.injective_iff_groupPairs' does not depend on any axioms
+   'PvsNP.Columnsort.W_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PvsNP.Columnsort.D_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PvsNP.Columnsort.W_le_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PvNP.lean exit=0 wall=11s
+   
+== R1_axioms.lean exit=0 wall=1s
+   'PvsNP.Abstract.P_eq_NP_iff' does not depend on any axioms
+   'PvsNP.ED.nodup_iff_adjDistinct' depends on axioms: [propext]
+   'PvsNP.ED.injective_iff_groupPairs' does not depend on any axioms
+   'PvsNP.Columnsort.W_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PvsNP.Columnsort.D_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PvsNP.Columnsort.W_le_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PvsNP.Columnsort.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PvsNP.Columnsort.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PvsNP.Columnsort.D_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PvsNP.Columnsort.D_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PvsNP.Columnsort.W_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PvsNP.Columnsort.W_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PvsNP.Columnsort.D_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PvsNP.Columnsort.pred_mul_add' depends on axioms: [propext]
+== PvNP_axioms.lean exit=0 wall=11s
+   'grid_lemma' does not depend on any axioms
+   't2Circuit9_size' does not depend on any axioms
+   't2Circuit9_correct' depends on axioms: [propext, Classical.choice]
+   'rr_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'rr_core_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

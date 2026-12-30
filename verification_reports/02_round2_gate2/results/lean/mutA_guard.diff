@@ -1,0 +1,11 @@
+--- PvsNP_Round1.lean
++++ mutA_guard.lean
+@@ -264,7 +264,7 @@
+ 
+ /- Sanity checks against the Python recurrence (`ed_local.py`, part [2]).
+ `#guard` evaluates with compiled code (a test, not a proof). -/
+-#guard W 3 5 = 464
++#guard W 3 5 = 465
+ #guard W 3 6 = 3376
+ #guard W 4 8 = 14176
+ #guard W 6 12 = 244096

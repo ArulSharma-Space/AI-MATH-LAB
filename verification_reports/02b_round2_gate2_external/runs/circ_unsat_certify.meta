@@ -1,0 +1,7 @@
+command: python3 -B circ_unsat_certify.py /home/claude/gate2/work/pvnp /home/claude/gate2/runs/circ_unsat_certify.json 3000000
+workdir: /home/claude/gate2/scripts
+timeout_s: 3600
+start_utc: 2026-12-30T01:21:57Z
+end_utc: 2026-12-30T01:54:10Z
+exit_status: 0
+wall_s: 1933.0

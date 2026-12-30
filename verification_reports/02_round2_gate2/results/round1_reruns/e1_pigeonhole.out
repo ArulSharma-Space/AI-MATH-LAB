@@ -1,0 +1,17 @@
+solver      n  vars  clauses  result      conflicts     seconds
+minisat22   5    30       81  UNSAT              201        0.00
+minisat22   6    42      133  UNSAT             2498        0.00
+minisat22   7    56      204  UNSAT            11530        0.03
+minisat22   8    72      297  UNSAT            39063        0.12
+minisat22   9    90      415  UNSAT           510308        2.55
+minisat22  10   110      561  UNSAT         10712415       77.03
+minisat22  11   132      738  budget hit    30000000      319.06
+glucose4    5    30       81  UNSAT              157        0.00
+glucose4    6    42      133  UNSAT              888        0.00
+glucose4    7    56      204  UNSAT             7406        0.08
+glucose4    8    72      297  UNSAT            48009        1.07
+glucose4    9    90      415  UNSAT           258231       11.20
+glucose4   10   110      561  UNSAT          1025658       96.10
+glucose4   11   132      738  UNSAT          4633183      842.50
+minisat22: conflict ratio per extra hole over the last sizes: 3.39, 13.06, 20.99
+glucose4: conflict ratio per extra hole over the last sizes: 5.38, 3.97, 4.52

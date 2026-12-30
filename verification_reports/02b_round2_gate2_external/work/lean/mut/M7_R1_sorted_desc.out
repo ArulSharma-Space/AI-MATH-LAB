@@ -1,0 +1,18 @@
+mut/M7_R1_sorted_desc.lean:82:29: error: Type mismatch
+  hs'.left b List.mem_cons_self
+has type
+  a ≥ b
+but is expected to have type
+  a ≤ b
+mut/M7_R1_sorted_desc.lean:87:19: error: Type mismatch
+  (List.pairwise_cons.mp hs'.right).left x h
+has type
+  b ≥ x
+but is expected to have type
+  b ≤ x
+'PvsNP.Abstract.P_eq_NP_iff' does not depend on any axioms
+'PvsNP.ED.nodup_iff_adjDistinct' depends on axioms: [propext, sorryAx]
+'PvsNP.ED.injective_iff_groupPairs' does not depend on any axioms
+'PvsNP.Columnsort.W_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.D_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.W_le_of' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+command: python3 -B ed_gate2_extra_checks.py /home/claude/gate2/work/ed_extra 8
+workdir: /home/claude/gate2/scripts
+timeout_s: 3000
+start_utc: 2026-12-30T01:19:05Z
+end_utc: 2026-12-30T01:22:42Z
+exit_status: 0
+wall_s: 216.1

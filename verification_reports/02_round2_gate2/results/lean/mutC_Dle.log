@@ -1,0 +1,26 @@
+mutC_Dle.lean:239:20: error: Type mismatch
+  Nat.le_refl 0
+has type
+  0 ≤ 0
+but is expected to have type
+  0 < 0
+mutC_Dle.lean:243:22: error: Type mismatch
+  Nat.zero_le ?m.100
+has type
+  0 ≤ ?m.100
+but is expected to have type
+  0 < j + 1
+mutC_Dle.lean:263:83: error: Application type mismatch: The argument
+  D_le τ j e h
+has type
+  D τ e < j
+but is expected to have type
+  D τ e ≤ j
+in the application
+  Nat.pow_le_pow_right ?m.60 (D_le τ j e h)
+'PvsNP.Abstract.P_eq_NP_iff' does not depend on any axioms
+'PvsNP.ED.nodup_iff_adjDistinct' depends on axioms: [propext]
+'PvsNP.ED.injective_iff_groupPairs' does not depend on any axioms
+'PvsNP.Columnsort.W_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.D_le' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.W_le_of' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

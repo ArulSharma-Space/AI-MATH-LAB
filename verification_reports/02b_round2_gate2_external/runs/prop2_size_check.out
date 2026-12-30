@@ -1,0 +1,21 @@
+eps=0.6
+  m=2^10 n=2.05e+04 k=387 P=6555 gates=6572  gates<=stated:True  2P+1<=stated:True  P/n^(2-2eps)=2.331
+  m=2^14 n=4.59e+05 k=2495 P=69751 gates=69779  gates<=stated:True  2P+1<=stated:True  P/n^(2-2eps)=2.062
+  m=2^18 n=9.44e+06 k=15308 P=765703 gates=765754  gates<=stated:True  2P+1<=stated:True  P/n^(2-2eps)=2.015
+  m=2^22 n=1.85e+08 k=91132 P=8215431 gates=8215522  gates<=stated:True  2P+1<=stated:True  P/n^(2-2eps)=2.003
+  m=2^26 n=3.49e+09 k=531705 P=86178756 gates=86178919  gates<=stated:True  2P+1<=stated:True  P/n^(2-2eps)=2.001
+  m=2^30 n=6.44e+10 k=3057953 P=887826591 gates=887826882  gates<=stated:True  2P+1<=stated:True  P/n^(2-2eps)=2.000
+eps=0.75
+  m=2^10 n=2.05e+04 k=1712 P=325 gates=326  gates<=stated:True  2P+1<=stated:True  P/n^(2-2eps)=2.271
+  m=2^14 n=4.59e+05 k=17628 P=1431 gates=1432  gates<=stated:True  2P+1<=stated:True  P/n^(2-2eps)=2.113
+  m=2^18 n=9.44e+06 k=170268 P=6216 gates=6217  gates<=stated:True  2P+1<=stated:True  P/n^(2-2eps)=2.023
+  m=2^22 n=1.85e+08 k=1583378 P=27495 gates=27496  gates<=stated:True  2P+1<=stated:True  P/n^(2-2eps)=2.024
+  m=2^26 n=3.49e+09 k=14357785 P=118828 gates=118829  gates<=stated:True  2P+1<=stated:True  P/n^(2-2eps)=2.012
+  m=2^30 n=6.44e+10 k=127875794 P=508536 gates=508537  gates<=stated:True  2P+1<=stated:True  P/n^(2-2eps)=2.004
+eps=0.9
+  m=2^10 n=2.05e+04 k=7590 P=21 gates=22  gates<=stated:True  2P+1<=stated:False  P/n^(2-2eps)=2.884
+  m=2^14 n=4.59e+05 k=124572 P=36 gates=37  gates<=stated:True  2P+1<=stated:False  P/n^(2-2eps)=2.655
+  m=2^18 n=9.44e+06 k=1893905 P=55 gates=56  gates<=stated:True  2P+1<=stated:True  P/n^(2-2eps)=2.215
+  m=2^22 n=1.85e+08 k=27510680 P=105 gates=106  gates<=stated:True  2P+1<=stated:True  P/n^(2-2eps)=2.333
+  m=2^26 n=3.49e+09 k=387708130 P=190 gates=191  gates<=stated:True  2P+1<=stated:True  P/n^(2-2eps)=2.345
+  m=2^30 n=6.44e+10 k=5347441083 P=325 gates=326  gates<=stated:True  2P+1<=stated:True  P/n^(2-2eps)=2.239

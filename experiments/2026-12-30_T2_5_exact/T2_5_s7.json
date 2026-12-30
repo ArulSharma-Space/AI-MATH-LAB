@@ -1,0 +1,12 @@
+{
+ "n": 5,
+ "s": 7,
+ "vars": 658,
+ "clauses": 26547,
+ "cnf_sha256": "f838816e4a7db97d5233fb8967ff319cd1f97769f7753fdab5777a0a73f850ac",
+ "solve_wall_s": 9.0,
+ "solver_status": "s UNSATISFIABLE",
+ "drat_wall_s": 9.9,
+ "drat": "VERIFIED",
+ "drat_bytes": 34628676
+}

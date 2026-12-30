@@ -1,0 +1,20 @@
+'PvsNP.Abstract.P_eq_NP_iff' does not depend on any axioms
+'PvsNP.ED.nodup_iff_adjDistinct' depends on axioms: [propext]
+'PvsNP.ED.injective_iff_groupPairs' does not depend on any axioms
+'PvsNP.Columnsort.W_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.D_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.W_le_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Abstract.P_eq_NP_iff' does not depend on any axioms
+'PvsNP.ED.nodup_iff_adjDistinct' depends on axioms: [propext]
+'PvsNP.ED.injective_iff_groupPairs' does not depend on any axioms
+'PvsNP.Columnsort.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.D_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.D_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.W_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.W_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.D_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.pred_mul_add' depends on axioms: [propext]
+'PvsNP.Columnsort.W_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.D_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.W_le_of' depends on axioms: [propext, Classical.choice, Quot.sound]

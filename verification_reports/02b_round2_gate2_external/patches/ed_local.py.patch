@@ -1,0 +1,33 @@
+--- ../round1_originals/ed_local.py	2026-12-30 05:47:22.000000000 +0530
++++ ed_local_fixed.py	2026-12-30 06:56:28.050406339 +0530
+@@ -223,8 +223,11 @@
+         assert work <= N * 4 ** D(e, tau)
+ 
+     # 3. full gate-level oracle circuits vs brute force ED
+-    for e, l, tau in [(4, 4, 0), (4, 6, 0), (5, 5, 3), (6, 4, 3)]:
++    # Gate 2 fix: (6, 4, 3) had 2^l = 16 < m = 64 keys, so no distinct input existed and the test
++    # only checked the forced answer 0. Replaced by (6, 8, 4), which is also inside Prop. B (tau >= 4).
++    for e, l, tau in [(4, 4, 0), (4, 6, 0), (5, 5, 3), (6, 8, 4)]:
+         m = 1 << e
++        assert (1 << l) >= m, "test needs 2^l >= m so that distinct inputs exist"
+         C, kmax = build_ed_circuit(e, l, tau)
+         gates_formula, k_formula = ed_circuit_size(e, l, tau)
+         assert len(C.gates) == gates_formula, (len(C.gates), gates_formula)
+@@ -271,10 +274,13 @@
+             gates, k = ed_circuit_size(e, l, tau)
+             # counting limit for ANY sorter network with sorters of <= 2^tau keys, implemented as above
+             lim = l * (math.lgamma(m + 1) / math.log(2)) / tau
+-            rows.append((e, n, label, tau, k, gates / n, lim / n, D(e, tau)))
+-    out.append("     e   n(bits)      fan-in target   tau  actual fan-in   size/n   (limit for any sorting-network build)/n  depth")
+-    for e, n, label, tau, k, ratio, limr, d in rows:
+-        out.append(f"    {e:3d}  {n:.3e}  {label:>14}  {tau:4d}  {k:13d}  {ratio:7.2f}   {limr:7.2f}  {d:3d}")
++            # Gate 2 fix: report whether the row really meets its fan-in target and lies inside Prop. B
++            target = {"n^(1/2)": n ** 0.5, "n^(1/4)": n ** 0.25, "n^(1/8)": n ** 0.125,
++                      "2^sqrt(log n)": 2 ** math.sqrt(log2n), "(log n)^2": log2n ** 2}[label]
++            rows.append((e, n, label, tau, k, gates / n, lim / n, D(e, tau), k <= target, tau >= 4))
++    out.append("     e   n(bits)      fan-in target   tau  actual fan-in   size/n   (limit for any sorting-network build)/n  depth  meets-target  in-PropB")
++    for e, n, label, tau, k, ratio, limr, d, ok, inb in rows:
++        out.append(f"    {e:3d}  {n:.3e}  {label:>14}  {tau:4d}  {k:13d}  {ratio:7.2f}   {limr:7.2f}  {d:3d}  {str(ok):>12}  {str(inb):>8}")
+ 
+     # 5. bound check: size <= 4 n ((e-3)/(tau-3))^gamma + 2m for tau >= 4
+     worst = 0

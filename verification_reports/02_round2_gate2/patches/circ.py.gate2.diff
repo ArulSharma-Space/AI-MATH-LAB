@@ -1,0 +1,50 @@
+--- circ.py
++++ circ.py.gate2
+@@ -6,7 +6,9 @@
+ from pysat.card import CardEnc
+ 
+ def find_circuit(n, tt, s, solver='cadical153', timeout=None, symmetric=False):
+-    """tt: list of 2^n bits, tt[t] = f(bits of t) with x_i = (t>>i)&1. Return circuit or None."""
++    """tt: list of 2^n bits, tt[t] = f(bits of t) with x_i = (t>>i)&1.
++    Return a circuit (SAT), None (UNSAT under this encoding) or the string 'TIMEOUT'.
++    [Gate 2 patch P-CIRC-2: `timeout` (seconds) is now honoured; before it was ignored.]"""
+     if tt[0] == 1: tt = [1-b for b in tt]; neg = True
+     else: neg = False
+     N = 1 << n
+@@ -65,7 +67,7 @@
+         for p, sp in sel[i].items():
+             for q, sq in sel[i+1].items():
+                 if g in q: continue
+-                if q <= p: cls.append([-sp, -sq])
++                if q < p: cls.append([-sp, -sq])  # Gate 2 patch P-CIRC-1: was `q <= p` (unsound)
+     # symmetry breaking 2: for a symmetric function the first gate reads two inputs; relabel them x0, x1.
+     if symmetric and s >= 1:
+         cls.append([sel[0][(0,1)]])
+@@ -73,7 +75,18 @@
+     for t in range(N):
+         cls.append([val[s-1][t]] if tt[t] else [-val[s-1][t]])
+     with Solver(name=solver, bootstrap_with=cls) as S:
+-        ok = S.solve()
++        if timeout is None:
++            ok = S.solve()
++        else:
++            # pysat's CaDiCaL ignores interrupt() (tested in Gate 2: a 3 s limit ran >10 min),
++            # so a timed call must use a solver that honours it.
++            assert solver in ('glucose4', 'glucose3', 'minisat22', 'maplechrono', 'lingeling'), \
++                "timeout needs an interruptible solver, e.g. solver='glucose4'"
++            import threading
++            timer = threading.Timer(timeout, S.interrupt); timer.start()
++            ok = S.solve_limited(expect_interrupt=True)
++            timer.cancel()
++            if ok is None: return 'TIMEOUT'
+         if not ok: return None
+         m = set(l for l in S.get_model() if l > 0)
+         circ = []
+@@ -99,6 +112,7 @@
+     for s in range(1, smax+1):
+         t0 = time.time()
+         c = find_circuit(n, tt, s, symmetric=symmetric)
++        if c == 'TIMEOUT': return None, None  # unreachable here (no timeout passed); kept for safety
+         if verbose: print(f'  s={s} {"SAT" if c else "UNSAT"} {time.time()-t0:.1f}s', flush=True)
+         if c:
+             assert all(eval_circuit(n, c, t) == tt[t] for t in range(1<<n)), 'verification failed'

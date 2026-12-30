@@ -1,0 +1,6 @@
+'PvsNP.Abstract.P_eq_NP_iff' does not depend on any axioms
+'PvsNP.ED.nodup_iff_adjDistinct' depends on axioms: [propext]
+'PvsNP.ED.injective_iff_groupPairs' does not depend on any axioms
+'PvsNP.Columnsort.W_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.D_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.W_le_of' depends on axioms: [propext, Classical.choice, Quot.sound]

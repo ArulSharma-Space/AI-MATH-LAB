@@ -1,0 +1,1 @@
+python3 -I python/t2_exact.py 6 10 /tmp/t2_6 /tmp/tools/cadical/build/cadical /tmp/tools/drat-trim/drat-trim 5400   # tests the unrefereed claim C(T2_6) >= 11 (L-003)

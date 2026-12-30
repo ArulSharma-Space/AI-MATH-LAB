@@ -1,0 +1,3 @@
+mut/M2_PvNP_size_21_to_20.lean:75:55: error: Tactic `decide` proved that the proposition
+  t2Circuit9.length = 20
+is false

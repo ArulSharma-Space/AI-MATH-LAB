@@ -1,0 +1,7 @@
+command: python3 -B grid.py 20
+workdir: /home/claude/gate2/work/pvnp
+timeout_s: 900
+start_utc: 2026-12-30T01:18:52Z
+end_utc: 2026-12-30T01:19:07Z
+exit_status: 0
+wall_s: 15.1

@@ -1,0 +1,5 @@
+grid.best(9): size 21 rows 3 | Lean t2Circuit9 gates: 21
+gate lists identical (op and inputs, in order): True | output is last gate: True
+n with dead (unused) gates in the reported circuit: [(2, 2, 1)]
+n where the printed column 2n+4sqrt(n)-9 is below the built size: [2, 3, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20]
+bound 2n+4*ceil(sqrt n)-9 holds for all 3<=n<=20: True

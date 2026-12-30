@@ -1,0 +1,51 @@
+--- ed_local.py
++++ ed_local.py.gate2
+@@ -223,7 +223,8 @@
+         assert work <= N * 4 ** D(e, tau)
+ 
+     # 3. full gate-level oracle circuits vs brute force ED
+-    for e, l, tau in [(4, 4, 0), (4, 6, 0), (5, 5, 3), (6, 4, 3)]:
++    # Gate 2 patch P-ED-1: (6, 4, 3) replaced by (6, 6, 3): with l=4 only 16 key values exist, so all 64-key inputs collide
++    for e, l, tau in [(4, 4, 0), (4, 6, 0), (5, 5, 3), (6, 6, 3)]:
+         m = 1 << e
+         C, kmax = build_ed_circuit(e, l, tau)
+         gates_formula, k_formula = ed_circuit_size(e, l, tau)
+@@ -271,24 +272,28 @@
+             gates, k = ed_circuit_size(e, l, tau)
+             # counting limit for ANY sorter network with sorters of <= 2^tau keys, implemented as above
+             lim = l * (math.lgamma(m + 1) / math.log(2)) / tau
+-            rows.append((e, n, label, tau, k, gates / n, lim / n, D(e, tau)))
+-    out.append("     e   n(bits)      fan-in target   tau  actual fan-in   size/n   (limit for any sorting-network build)/n  depth")
+-    for e, n, label, tau, k, ratio, limr, d in rows:
+-        out.append(f"    {e:3d}  {n:.3e}  {label:>14}  {tau:4d}  {k:13d}  {ratio:7.2f}   {limr:7.2f}  {d:3d}")
++            # Gate 2 patch P-ED-2: record the numeric target and whether the row is covered by Proposition B (tau >= 4)
++            target = {"n^(1/2)": n ** 0.5, "n^(1/4)": n ** 0.25, "n^(1/8)": n ** 0.125,
++                      "2^sqrt(log n)": 2 ** math.sqrt(log2n), "(log n)^2": log2n ** 2}[label]
++            flag = ("ok" if k <= target else "EXCEEDS") + ("" if tau >= 4 else ",tau<4")
++            rows.append((e, n, label, tau, k, gates / n, lim / n, D(e, tau), flag))
++    out.append("     e   n(bits)      fan-in target   tau  actual fan-in   size/n   (limit for any sorting-network build)/n  depth  check")
++    for e, n, label, tau, k, ratio, limr, d, flag in rows:
++        out.append(f"    {e:3d}  {n:.3e}  {label:>14}  {tau:4d}  {k:13d}  {ratio:7.2f}   {limr:7.2f}  {d:3d}  {flag}")
+ 
+     # 5. bound check: size <= 4 n ((e-3)/(tau-3))^gamma + 2m for tau >= 4
+     worst = 0
+     for e in range(5, 80):
+         for tau in range(4, e):
+             m = 1 << e
+-            l = 1
+-            gates, _ = ed_circuit_size(e, l, tau)
+-            bound = 4 * m * l * ((e - 3) / (tau - 3)) ** gamma + 2 * m
+-            worst = max(worst, gates / bound)
+-            assert gates <= bound, (e, tau)
++            for l in (1, e, 2 * e):  # Gate 2 patch P-ED-3: was l = 1 only
++                gates, _ = ed_circuit_size(e, l, tau)
++                bound = 4 * m * l * ((e - 3) / (tau - 3)) ** gamma + 2 * m
++                worst = max(worst, gates / bound)
++                assert gates <= bound, (e, tau, l)
+             # depth bound
+             assert D(e, tau) <= math.ceil(math.log((e - 3) / (tau - 3)) / math.log(1.5) - 1e-12) or (e - 3) <= (tau - 3), (e, tau)
+-    out.append(f"[5] size <= 4n((e-3)/(tau-3))^gamma + 2m checked for all 5<=e<80, 4<=tau<e (max ratio {worst:.3f}); depth bound checked")
++    out.append(f"[5] size <= 4n((e-3)/(tau-3))^gamma + 2m checked for all 5<=e<80, 4<=tau<e, l in (1,e,2e) (max ratio {worst:.3f}); depth bound checked")
+     print("\n".join(out))
+ 
+ 

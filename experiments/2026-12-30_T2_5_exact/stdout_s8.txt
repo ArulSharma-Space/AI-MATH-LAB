@@ -1,0 +1,2 @@
+{"n": 5, "s": 8, "vars": 824, "clauses": 37415, "cnf_sha256": "e3f584d713d67b47fb6f13a0725c8d0d366c7676f3aeaca64046f0e4aed56d4a", "solve_wall_s": 411.6, "solver_status": "s UNSATISFIABLE", "drat_wall_s": 613.3, "drat": "VERIFIED", "drat_bytes": 934149266}
+exit 0 end Wed Dec 30 05:10:11 UTC 2026

@@ -1,0 +1,9 @@
+--- grid.py
++++ grid.py.gate2
+@@ -53,4 +53,5 @@
+     for n in range(2, int(sys.argv[1]) + 1):
+         size, rows, G, out = best(n)
+         ok = all(evaluate(G, out, x) == (bin(x).count('1') >= 2) for x in range(1 << n)) if n <= 20 else None
+-        print(f'n={n:3d} grid_size={size:4d} rows={rows:2d} 3n-5={3*n-5:4d} 2n+4sqrt(n)-9={2*n+4*math.sqrt(n)-9:7.1f} verified={ok}')
++        # Gate 2 patch P-GRID-1: the proved bound uses ceil(sqrt(n)); the old column used sqrt(n)
++        print(f'n={n:3d} grid_size={size:4d} rows={rows:2d} 3n-5={3*n-5:4d} 2n+4ceil(sqrt(n))-9={2*n+4*math.isqrt(n-1)+4-9:4d} verified={ok}')

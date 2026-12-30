@@ -1,0 +1,24 @@
+1. T2_9 circuit: 21 gates, ops ['and', 'or'] correct on all 512 inputs: True
+2.  n  grid  formula(2n+2r+2k-9)  bound(2n+4k-9)  3n-5  2n-3
+    3    5 (best rows   5)    5    5    4    3  checked=True
+    4    7 (best rows   7)    7    7    7    5  checked=True
+    5   11 (best rows  11)   11   13   10    7  checked=True
+    6   13 (best rows  13)   13   15   13    9  checked=True
+    7   17 (best rows  17)   17   17   16   11  checked=True
+    8   19 (best rows  19)   19   19   19   13  checked=True
+    9   21 (best rows  21)   21   21   22   15  checked=True
+   10   25 (best rows  25)   25   27   25   17  checked=True
+   11   27 (best rows  27)   27   29   28   19  checked=True
+   12   29 (best rows  29)   29   31   31   21  checked=True
+   13   33 (best rows  33)   33   33   34   23  checked=True
+   14   35 (best rows  35)   35   35   37   25  checked=True
+   15   37 (best rows  37)   37   37   40   27  checked=True
+   16   39 (best rows  39)   39   39   43   29  checked=True
+   17   43 (best rows  43)   43   45   46   31  checked=skipped
+   18   45 (best rows  45)   45   47   49   33  checked=skipped
+   19   47 (best rows  47)   47   49   52   35  checked=skipped
+   20   49 (best rows  49)   49   51   55   37  checked=skipped
+3. orderings of a valid 4-gate T2_3 circuit and the strict constraint (violations listed):
+   ('A', 'B', 'D', 'O') violates at positions [0]
+   ('A', 'D', 'B', 'O') violates at positions [1]
+   ('B', 'A', 'D', 'O') violates at positions [0]

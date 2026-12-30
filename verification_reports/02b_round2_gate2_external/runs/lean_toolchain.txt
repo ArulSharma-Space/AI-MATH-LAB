@@ -1,0 +1,4 @@
+lean --version: Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+elan --version: elan 4.5.0 (36ddaff58 2026-11-30)
+leanprover/lean4:v4.37.1 (resolved from default 'leanprover/lean4:stable')
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)

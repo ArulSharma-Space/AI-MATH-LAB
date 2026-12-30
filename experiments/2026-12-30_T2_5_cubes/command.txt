@@ -1,0 +1,4 @@
+# run from AI-MATH-LAB/. Base CNF = T2_5 at s = 9, built by python/t2_exact.py (circ_gate2 encoding, symmetric=True),
+# sha256 852d40b7df94d821c059b3fa175dcd0e63bf1edea855aa20c37c894f2a53ef5c (also recorded in summary.json)
+python3 -I python/t2_exact.py 5 9 /tmp/t2_5 <cadical> <drat-trim> 5400     # only used to write /tmp/t2_5/T2_5_s9.cnf (that solve was interrupted)
+python3 -I python/cube_run.py /tmp/t2_5/T2_5_s9.cnf 5 /tmp/cubes9 <cadical> <drat-trim> 4 20000

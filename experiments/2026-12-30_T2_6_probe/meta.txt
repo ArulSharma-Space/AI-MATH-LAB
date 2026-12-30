@@ -1,0 +1,2 @@
+started Wed Dec 30 04:41:59 UTC 2026 (approx 04:42)
+s=10 (n=6): INTERRUPTED ~05:27 UTC after ~46 min by the same worker restart. No answer. Partial proof (6.1 GB) deleted.

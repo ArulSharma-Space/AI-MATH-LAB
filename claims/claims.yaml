@@ -1,0 +1,110 @@
+# AI-MATH-LAB claim registry (format: verification_reports/03_round2_gate3/10 §2). One ID = one statement; IDs are never reused.
+# Status vocabulary: PROVED, FORMALLY VERIFIED, EXPERIMENTALLY TESTED, KNOWN RESULT, POTENTIALLY NEW,
+# CONJECTURE, UNVERIFIED, INCORRECT, INCOMPLETE.  "Computer-assisted" PROVED = DRAT-checked SAT + hand
+# proof of encoding completeness (not formalised). Nothing here bears on P vs NP itself.
+# Prior IDs (P2-*, A-*, B-*, LEAN-*) come from verification_reports/01_round2_gate1/02_CLAIM_REGISTER*.md; statuses as of Gate 2.
+
+- id: P2-01
+  statement: "C(T2_2) = 1 over B2 (T2_n(x) = [x_1+...+x_n >= 2]; size = number of binary gates)."
+  source: round1 Phase 2 doc, Result 1
+  status: PROVED
+  status_note: "trivial: AND(x1,x2); at least one gate is needed."
+  literature: [KNOWN, folklore]
+  history: ["2026-12-29: PROVED (Gate 1)"]
+
+- id: P2-02
+  statement: "C(T2_3) = 4 over B2."
+  dependencies: [CODE-05-fixed (patch P-CIRC-1)]
+  evidence: [{type: computation, path: verification_reports/02_round2_gate2/results/g2_circ_validation.json, certificate: "DRAT, drat-trim VERIFIED"}]
+  status: PROVED
+  status_note: "computer-assisted; T2_3 = MAJ_3; also KNOWN (Knuth 4A §7.1.2 covers all 3-input functions, L-001)"
+  history: ["2026-12-29: EXPERIMENTALLY TESTED (Gate 1)", "2026-12-30: PROVED computer-assisted (Gate 2)"]
+
+- id: P2-03
+  statement: "C(T2_4) = 7 over B2."
+  evidence:
+    - {type: computation, path: verification_reports/02_round2_gate2/results/g2_circ_validation.json, certificate: DRAT}
+    - {type: computation, path: "check.sh step 3 (re-run 2026-12-30, independent driver python/t2_exact.py)", certificate: DRAT}
+    - {type: formal, path: lean/T2Circuits.lean, part: "upper bound only (c4_correct)"}
+  status: PROVED
+  status_note: "computer-assisted lower bound; upper bound C <= 7 FORMALLY VERIFIED (LAB-LEAN-01). KNOWN: Knuth (L-001); L-003 also lists 7 as proven."
+  history: ["2026-12-29: EXPERIMENTALLY TESTED (Gate 1)", "2026-12-30: PROVED computer-assisted (Gate 2)"]
+
+- id: P2-04
+  statement: "C(XOR_n) = n - 1 over B2 for n <= 4."
+  status: PROVED
+  status_note: "two-line proof (every input must be read; XOR chain); KNOWN RESULT (folklore)."
+  history: ["2026-12-29: PROVED (Gate 1)"]
+
+- id: P2-05
+  statement: "C(MAJ_3) = 4 over B2."
+  status: PROVED
+  status_note: "same function as P2-02; kept separate because the round 1 doc states it separately."
+  history: ["2026-12-29: EXPERIMENTALLY TESTED (Gate 1)", "2026-12-30: PROVED computer-assisted (Gate 2)"]
+
+- id: P2-06
+  statement: "Over all 32 symmetric 4-input Boolean functions, the maximum B2 circuit size is 7."
+  evidence: [{type: computation, path: verification_reports/02_round2_gate2/results/g2_circ_validation.json, certificate: DRAT}]
+  status: PROVED
+  status_note: "computer-assisted; KNOWN via Knuth's 4-input table (L-001, not opened)."
+  history: ["2026-12-29: EXPERIMENTALLY TESTED (Gate 1)", "2026-12-30: PROVED computer-assisted (Gate 2)"]
+
+- id: A-01
+  statement: "There is an oracle A with SPACE^Ã[O(n)] ⊆ SIZE^A[O(n)], Ã the multilinear extension (attempt log p.5)."
+  evidence: [{type: proof, path: verification_reports/01_round2_gate1/03_MATHEMATICAL_AUDIT_rev3.md, part: A.5}]
+  status: KNOWN RESULT
+  status_note: "PROVED under stated conventions + lemmas L1-L3 (INCOMPLETE as written); appears to be a special case of Chen-Hu-Ren arXiv:2511.14038 Thm 1.5 (Gate 2, 06)."
+  history: ["2026-12-29: UNVERIFIED (Gate 1, source missing)", "2026-12-29: PROVED conditional / INCOMPLETE (Gate 1 rev3)", "2026-12-30: KNOWN RESULT (Gate 2 literature)"]
+
+- id: B-01
+  statement: "For m = 2^e, 4 <= tau < e: ED(m, l) has oracle circuits with fan-in <= 2^tau * l and <= n*4^D + 2m gates (Prop. B, attempt log p.7)."
+  dependencies: [B-07 (Leighton's columnsort theorem, not re-proved)]
+  status: PROVED
+  status_note: "conditional on Leighton's theorem; power-of-two m only (INCOMPLETE for general m). At most a 'potentially new observation'; not labelled POTENTIALLY NEW because the required literature search is not done."
+  history: ["2026-12-29: UNVERIFIED (Gate 1)", "2026-12-29: PROVED conditional (Gate 1 rev3)"]
+
+- id: B-06
+  statement: "Prop. B′: sorter-network constructions with t-key sorters, one gate per output bit, need >= l*log2(m!)/log2(t) gates."
+  status: PROVED
+  status_note: "for that construction method only; NOT a lower bound for ED. The 'far above n(log n)^sigma' remark is INCOMPLETE (needs sigma < 1)."
+  history: ["2026-12-29: PROVED for the method (Gate 1 rev3)"]
+
+- id: LEAN-06
+  statement: "PvsNP_Round1.lean header: a large property that (almost) never holds on pseudorandom truth tables gives a distinguisher with advantage >= density - error."
+  status: INCORRECT
+  status_note: "as a description of what the file proves: no truth tables, PRFs, distinguishers or running time appear in the Lean statements."
+  history: ["2026-12-29: INCORRECT (Gate 1)"]
+
+# ---- new claims from AI-MATH-LAB work (2026-12-30) ----
+
+- id: LAB-LEAN-01
+  statement: "The explicit 7-gate circuit c4 in lean/T2Circuits.lean is well-formed and computes T2_4 on all 16 inputs; hence C(T2_4) <= 7."
+  evidence: [{type: formal, path: lean/T2Circuits.lean, axioms: "propext, Classical.choice", toolchain: "lean4 v4.37.1, no Mathlib"}]
+  status: FORMALLY VERIFIED
+  status_note: "mutation tests: changing one gate table or the target makes `decide` fail (experiments/2026-12-30_lean_T2/)."
+  history: ["2026-12-30: FORMALLY VERIFIED"]
+
+- id: LAB-LEAN-02
+  statement: "The explicit 10-gate circuit c5 in lean/T2Circuits.lean is well-formed and computes T2_5 on all 32 inputs; hence C(T2_5) <= 10."
+  evidence: [{type: formal, path: lean/T2Circuits.lean}]
+  status: FORMALLY VERIFIED
+  status_note: "10 = 3n - 5, the classical upper bound, so this is KNOWN in value; only the certificate is new to this project."
+  history: ["2026-12-30: FORMALLY VERIFIED"]
+
+- id: LAB-Q2-00
+  statement: "C(T2_5) >= 9 over B2 (no circuit of 8 or fewer gates computes T2_5)."
+  dependencies: [P-CIRC-1 lexicographic rule + first-gate rule, completeness hand proof verification_reports/02_round2_gate2/04 §7]
+  evidence: [{type: computation, path: experiments/2026-12-30_T2_5_exact/, certificate: "s=7 and s=8 UNSAT, drat-trim VERIFIED"}]
+  status: PROVED
+  status_note: "computer-assisted; encoding completeness is a hand proof, not formalised. KNOWN RESULT in value (Knuth computed all 5-input costs, L-001). Agrees with the unrefereed 2n-1 bound of L-003."
+  history: ["2026-12-30: PROVED computer-assisted"]
+
+- id: LAB-Q2-01
+  statement: "C(T2_5) = 10 over B2."
+  dependencies: [LAB-Q2-00, LAB-LEAN-02, P-CIRC-1 lexicographic rule + first-gate rule, completeness hand proof verification_reports/02_round2_gate2/04 §7, cube-cover argument in python/cube_run.py docstring]
+  evidence:
+    - {type: computation, path: experiments/2026-12-30_T2_5_cubes/, certificate: "s=9 split into 16 cubes, all UNSAT, all drat-trim VERIFIED"}
+    - {type: formal, path: lean/T2Circuits.lean, part: "upper bound C <= 10"}
+  status: PROVED
+  status_note: "computer-assisted lower bound (DRAT proofs were checked, then deleted for size; regenerable); upper bound FORMALLY VERIFIED. KNOWN RESULT in value: Knuth computed all 5-input costs (L-001, not opened). Matches the unproven entry 10 in L-003. Not new."
+  history: ["2026-12-30 05:45: INCOMPLETE (s=9 run interrupted)", "2026-12-30 07:58: PROVED computer-assisted (cube-and-conquer, 16/16 VERIFIED)"]

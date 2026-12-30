@@ -1,0 +1,15 @@
+### main
+'c4_correct' depends on axioms: [propext, Classical.choice]
+'c5_correct' depends on axioms: [propext, Classical.choice]
+'c5_wf' depends on axioms: [propext, Classical.choice]
+exit 0
+### mutation A
+/tmp/mutA.lean:66:66: error: Tactic `decide` proved that the proposition
+  ∀ (x : Nat), x < 32 → evalCirc 5 c5 x = T2 5 x
+is false
+'c4_correct' depends on axioms: [propext, Classical.choice]
+### mutation B
+/tmp/mutB.lean:66:70: error: Tactic `decide` proved that the proposition
+  ∀ (x : Nat), x < 32 → evalCirc 5 c5 x = T2 5 (x + 1)
+is false
+'c4_correct' depends on axioms: [propext, Classical.choice]

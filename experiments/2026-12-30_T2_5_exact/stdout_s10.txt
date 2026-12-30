@@ -1,0 +1,2 @@
+{"n": 5, "s": 10, "vars": 1230, "clauses": 68048, "cnf_sha256": "592df14e1013c497484b767984539e4e6af4e2c3e723b09e7218cdf74208a471", "solve_wall_s": 8.9, "solver_status": "s SATISFIABLE", "output_negated": false, "independent_check": "PASS"}
+exit 0 end Wed Dec 30 04:37:19 UTC 2026

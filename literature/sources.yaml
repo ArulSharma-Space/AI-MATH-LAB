@@ -1,0 +1,44 @@
+# AI-MATH-LAB literature register. Grades: OPENED (text actually read), LOCATED (found, not read),
+# UNVERIFIED (cited from memory or second-hand). One entry per source. Dates are UTC.
+# Earlier sources (S1..S10 etc.) are in verification_reports/02_round2_gate2/06_LITERATURE_AND_NOVELTY_REVIEW.md and are not repeated here.
+
+- id: L-001
+  cite: "D. E. Knuth, The Art of Computer Programming, Vol. 4A, §7.1.2 (Boolean evaluation)"
+  grade: LOCATED (second-hand)
+  date: 2026-12-30
+  what_was_checked: >
+    Not opened (no copy available here). Soeken, Haaswijk, Testa, Mishchenko, De Micheli,
+    "Classifying Functions with Exact Synthesis", ISMVL 2017 (L-002, OPENED via fetch) states in §I
+    that Knuth "has computed the combinational complexity of all 4- and 5-input Boolean functions"
+    and reproduces his 5-input table as their Table II.
+  consequence: >
+    C(T2_5) over B2 is almost certainly already determined by Knuth's computation. Q2 at n = 5 is
+    therefore a REPRODUCTION, not open research. Whether TAOCP prints the value for T2_5 itself was
+    not checked. Arul's plan week 8 (library look-up) is still useful to confirm the printed number.
+- id: L-002
+  cite: "M. Soeken et al., Classifying Functions with Exact Synthesis, ISMVL 2017"
+  url: https://msoeken.github.io/papers/2017_ismvl.pdf
+  grade: OPENED (via automated fetch and summary; not read line by line)
+  date: 2026-12-30
+  what_was_checked: "§I statement about Knuth's 5-input computation; no T2_5 value in the paper."
+- id: L-003
+  cite: "aristk/boolean-circuits, GitHub repository, 'Efficient Boolean circuits for some symmetric functions' (README)"
+  url: https://github.com/aristk/boolean-circuits
+  grade: OPENED (README.md downloaded 2026-12-30 via raw.githubusercontent.com; util/ files not opened)
+  date: 2026-12-30
+  peer_reviewed: false
+  what_was_checked: >
+    'Sizes' table: threshold2 over B2 is 1,4,7,10,13,16,19,21,24 for n = 2..10; only n <= 4 are in
+    bold ("proven optimal"); n = 5 (10) and n = 6 (13) are NOT bold, i.e. not proven optimal there.
+    It claims C_B2(THR2_n) >= 2n - 1 for n >= 4 [its own 'B2Lower' note, LRAT-checked terminal cases],
+    giving 9 <= C(T2_5) <= 10 and 11 <= C(T2_6) <= 13 by its account. References include
+    KPS22 (arXiv:2102.12579) and Knuth Vol 4 Fasc 6 (2015) [Kn15], but not TAOCP 4A §7.1.2 for THR2.
+  consequence: >
+    The repository did not have a certified value for C(T2_5). That does not make it new: see L-001.
+    Its 2n - 1 bound is unrefereed; treat as UNVERIFIED here.
+- id: L-004
+  cite: "A. S. Kulikov, D. Pechenev, N. Slezkin, SAT-based circuit local improvement, MFCS 2022"
+  url: https://arxiv.org/abs/2102.12579
+  grade: OPENED (abstract, Gate 3)
+  date: 2026-12-30
+  what_was_checked: already in Gate 3 (08 Q2); re-cited by L-003.

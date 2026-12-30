@@ -1,0 +1,73 @@
+(a) grid.py: n, size, rows, dead gates, live size, 3n-5, ceil-bound 2n+4ceil(sqrt n)-9, independent check
+   n= 2 size=  2 rows=1 dead=1 live=  1 3n-5=  1 bound=  3 ok=True
+   n= 3 size=  5 rows=2 dead=0 live=  5 3n-5=  4 bound=  5 ok=True
+   n= 4 size=  7 rows=2 dead=0 live=  7 3n-5=  7 bound=  7 ok=True
+   n= 5 size= 11 rows=2 dead=0 live= 11 3n-5= 10 bound= 13 ok=True
+   n= 6 size= 13 rows=2 dead=0 live= 13 3n-5= 13 bound= 15 ok=True
+   n= 7 size= 17 rows=2 dead=0 live= 17 3n-5= 16 bound= 17 ok=True
+   n= 8 size= 19 rows=2 dead=0 live= 19 3n-5= 19 bound= 19 ok=True
+   n= 9 size= 21 rows=3 dead=0 live= 21 3n-5= 22 bound= 21 ok=True
+   n=10 size= 25 rows=2 dead=0 live= 25 3n-5= 25 bound= 27 ok=True
+   n=11 size= 27 rows=3 dead=0 live= 27 3n-5= 28 bound= 29 ok=True
+   n=12 size= 29 rows=3 dead=0 live= 29 3n-5= 31 bound= 31 ok=True
+   n=13 size= 33 rows=3 dead=0 live= 33 3n-5= 34 bound= 33 ok=True
+   n=14 size= 35 rows=3 dead=0 live= 35 3n-5= 37 bound= 35 ok=True
+   n=15 size= 37 rows=3 dead=0 live= 37 3n-5= 40 bound= 37 ok=True
+   n=16 size= 39 rows=4 dead=0 live= 39 3n-5= 43 bound= 39 ok=True
+   n=17 size= 43 rows=3 dead=0 live= 43 3n-5= 46 bound= 45 ok=True
+   n=18 size= 45 rows=3 dead=0 live= 45 3n-5= 49 bound= 47 ok=True
+   rows=1 choice: dead gates for n=2..8: [1, 2, 3, 4, 5, 6, 7]
+
+(b) ed_local.py fan-in targets vs actual fan-in (table [4] rows)
+   e=20        n^(1/2): target         6476  tau=7  actual fan-in       5120  MEETS target  
+   e=20        n^(1/4): target        80.48  tau=3  actual fan-in        320  EXCEEDS target x4.0  (tau<4: outside Prop B)
+   e=20        n^(1/8): target        8.971  tau=3  actual fan-in        320  EXCEEDS target x35.7  (tau<4: outside Prop B)
+   e=20  2^sqrt(log n): target        32.72  tau=3  actual fan-in        320  EXCEEDS target x9.8  (tau<4: outside Prop B)
+   e=20      (log n)^2: target        641.2  tau=4  actual fan-in        640  MEETS target  
+   e=30        n^(1/2): target    2.538e+05  tau=12  actual fan-in     245760  MEETS target  
+   e=30        n^(1/4): target        503.8  tau=3  actual fan-in        480  MEETS target  (tau<4: outside Prop B)
+   e=30        n^(1/8): target        22.45  tau=3  actual fan-in        480  EXCEEDS target x21.4  (tau<4: outside Prop B)
+   e=30  2^sqrt(log n): target        63.66  tau=3  actual fan-in        480  EXCEEDS target x7.5  (tau<4: outside Prop B)
+   e=30      (log n)^2: target         1289  tau=4  actual fan-in        960  MEETS target  
+   e=40        n^(1/2): target    9.379e+06  tau=16  actual fan-in    5242880  MEETS target  
+   e=40        n^(1/4): target         3062  tau=5  actual fan-in       2560  MEETS target  
+   e=40        n^(1/8): target        55.34  tau=3  actual fan-in        640  EXCEEDS target x11.6  (tau<4: outside Prop B)
+   e=40  2^sqrt(log n): target        111.9  tau=3  actual fan-in        640  EXCEEDS target x5.7  (tau<4: outside Prop B)
+   e=40      (log n)^2: target         2146  tau=4  actual fan-in       1280  MEETS target  
+   e=60        n^(1/2): target    1.176e+10  tau=26  actual fan-in 8053063680  MEETS target  
+   e=60        n^(1/4): target    1.085e+05  tau=9  actual fan-in      61440  MEETS target  
+   e=60        n^(1/8): target        329.3  tau=3  actual fan-in        960  EXCEEDS target x2.9  (tau<4: outside Prop B)
+   e=60  2^sqrt(log n): target          290  tau=3  actual fan-in        960  EXCEEDS target x3.3  (tau<4: outside Prop B)
+   e=60      (log n)^2: target         4477  tau=5  actual fan-in       3840  MEETS target  
+   fan-in clamp: for tau<=3 the code uses base = 2^max(tau,3) keys, so fan-in = 8*l, e.g. [(0, 40), (1, 40), (2, 40), (3, 40), (4, 80), (5, 160)]
+
+(b2) m=64 test redone with keys long enough to be distinct (2^l >= m)
+   m=64 l=6 tau=3: gates=20321 (formula 20321) fan-in 48; agree 200/200; distinct inputs 100, collision inputs 100
+   m=64 l=7 tau=3: gates=23697 (formula 23697) fan-in 56; agree 200/200; distinct inputs 100, collision inputs 100
+   m=64 l=7 tau=4: gates=6560 (formula 6560) fan-in 112; agree 200/200; distinct inputs 100, collision inputs 100
+   original [3] case m=64, l=4: 2^l = 16 < m = 64, so every input has a collision (pigeonhole)
+
+(b3) size bound with l > 1 (Round 1 checked l = 1 only)
+   holds for 5<=e<60, 4<=tau<e, l in (e,2e,3e); max ratio 0.939
+
+(c) e2b_regular_xorsat.py instances (replaying rng = Random(7) exactly as main() does)
+   n= 30: 3-regular OK, no repeated variable; (log2 #solutions, duplicate equations) per instance = [(0, 0), (0, 0), (0, 0), (0, 0), (0, 0)]
+   n= 45: 3-regular OK, no repeated variable; (log2 #solutions, duplicate equations) per instance = [(1, 0), (1, 0), (1, 0), (1, 0), (0, 0)]
+   n= 60: 3-regular OK, no repeated variable; (log2 #solutions, duplicate equations) per instance = [(0, 0), (0, 0), (1, 0), (0, 0), (1, 0)]
+   n= 75: 3-regular OK, no repeated variable; (log2 #solutions, duplicate equations) per instance = [(1, 0), (0, 0), (2, 0), (1, 0), (1, 0)]
+   n= 90: 3-regular OK, no repeated variable; (log2 #solutions, duplicate equations) per instance = [(2, 0), (0, 0), (0, 0), (0, 0), (1, 0)]
+   n=105: 3-regular OK, no repeated variable; (log2 #solutions, duplicate equations) per instance = [(0, 0), (2, 0), (0, 0), (1, 0), (1, 0)]
+   n=120: 3-regular OK, no repeated variable; (log2 #solutions, duplicate equations) per instance = [(1, 0), (1, 0), (1, 0), (1, 0), (1, 0)]
+   n=135: 3-regular OK, no repeated variable; (log2 #solutions, duplicate equations) per instance = [(1, 0), (1, 0), (1, 0), (1, 0), (0, 0)]
+   n=150: 3-regular OK, no repeated variable; (log2 #solutions, duplicate equations) per instance = [(1, 0), (0, 0), (1, 0), (1, 0), (0, 0)]
+
+(c2) e2_xorsat.py section A instances (rng = Random(20261230), first five draws)
+   n=1000: m=900, rank=897, planted solution satisfies: True
+   n=2000: m=1800, rank=1800, planted solution satisfies: True
+   n=4000: m=3600, rank=3600, planted solution satisfies: True
+
+(d) e1 PHP encoding: clause count (n+1) + n*C(n+1,2); brute-force UNSAT check for n<=3
+   n=1: vars=2, clauses=3, satisfiable by brute force: False
+   n=2: vars=6, clauses=9, satisfiable by brute force: False
+   n=3: vars=12, clauses=22, satisfiable by brute force: False
+   clause counts match formula for n=1..10

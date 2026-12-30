@@ -1,0 +1,7 @@
+command: python3 -B circ_certify_smaller_sizes.py /home/claude/gate2/work/pvnp /home/claude/gate2/runs/circ_audit.json /home/claude/gate2/runs/circ_certify_smaller_sizes.json
+workdir: /home/claude/gate2/scripts
+timeout_s: 3000
+start_utc: 2026-12-30T01:59:58Z
+end_utc: 2026-12-30T02:00:50Z
+exit_status: 0
+wall_s: 52.2

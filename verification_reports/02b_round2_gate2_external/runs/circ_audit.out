@@ -1,0 +1,46 @@
+== named functions: minimum size under each encoding (symmetric flag on and off)
+  T2_2: sizes={'original/sym=True': 1, 'original/sym=False': 1, 'fixed/sym=True': 1, 'fixed/sym=False': 1, 'norule/sym=True': 1, 'norule/sym=False': 1} indep_eval_ok={True}
+  T2_3: sizes={'original/sym=True': 4, 'original/sym=False': 4, 'fixed/sym=True': 4, 'fixed/sym=False': 4, 'norule/sym=True': 4, 'norule/sym=False': 4} indep_eval_ok={True}
+  T2_4: sizes={'original/sym=True': 7, 'original/sym=False': 7, 'fixed/sym=True': 7, 'fixed/sym=False': 7, 'norule/sym=True': 7, 'norule/sym=False': 7} indep_eval_ok={True}
+  XOR_2: sizes={'original/sym=True': 1, 'original/sym=False': 1, 'fixed/sym=True': 1, 'fixed/sym=False': 1, 'norule/sym=True': 1, 'norule/sym=False': 1} indep_eval_ok={True}
+  XOR_3: sizes={'original/sym=True': 2, 'original/sym=False': 2, 'fixed/sym=True': 2, 'fixed/sym=False': 2, 'norule/sym=True': 2, 'norule/sym=False': 2} indep_eval_ok={True}
+  XOR_4: sizes={'original/sym=True': 3, 'original/sym=False': 3, 'fixed/sym=True': 3, 'fixed/sym=False': 3, 'norule/sym=True': 3, 'norule/sym=False': 3} indep_eval_ok={True}
+  MAJ_3: sizes={'original/sym=True': 4, 'original/sym=False': 4, 'fixed/sym=True': 4, 'fixed/sym=False': 4, 'norule/sym=True': 4, 'norule/sym=False': 4} indep_eval_ok={True}
+== all 32 symmetric functions of 4 inputs (value vector over weights 0..4), symmetric=True
+  00000: original=0, fixed=0, norule=0  eval_ok={None}
+  00001: original=3, fixed=3, norule=3  eval_ok={True}
+  00010: original=7, fixed=7, norule=7  eval_ok={True}
+  00011: original=7, fixed=7, norule=7  eval_ok={True}
+  00100: original=6, fixed=6, norule=6  eval_ok={True}
+  00101: original=6, fixed=6, norule=6  eval_ok={True}
+  00110: original=6, fixed=6, norule=6  eval_ok={True}
+  00111: original=7, fixed=7, norule=7  eval_ok={True}
+  01000: original=7, fixed=7, norule=7  eval_ok={True}
+  01001: original=7, fixed=7, norule=7  eval_ok={True}
+  01010: original=3, fixed=3, norule=3  eval_ok={True}
+  01011: original=6, fixed=6, norule=6  eval_ok={True}
+  01100: original=6, fixed=6, norule=6  eval_ok={True}
+  01101: original=7, fixed=7, norule=7  eval_ok={True}
+  01110: original=5, fixed=5, norule=5  eval_ok={True}
+  01111: original=3, fixed=3, norule=3  eval_ok={True}
+  10000: original=3, fixed=3, norule=3  eval_ok={True}
+  10001: original=5, fixed=5, norule=5  eval_ok={True}
+  10010: original=7, fixed=7, norule=7  eval_ok={True}
+  10011: original=6, fixed=6, norule=6  eval_ok={True}
+  10100: original=6, fixed=6, norule=6  eval_ok={True}
+  10101: original=3, fixed=3, norule=3  eval_ok={True}
+  10110: original=7, fixed=7, norule=7  eval_ok={True}
+  10111: original=7, fixed=7, norule=7  eval_ok={True}
+  11000: original=7, fixed=7, norule=7  eval_ok={True}
+  11001: original=6, fixed=6, norule=6  eval_ok={True}
+  11010: original=6, fixed=6, norule=6  eval_ok={True}
+  11011: original=6, fixed=6, norule=6  eval_ok={True}
+  11100: original=7, fixed=7, norule=7  eval_ok={True}
+  11101: original=7, fixed=7, norule=7  eval_ok={True}
+  11110: original=3, fixed=3, norule=3  eval_ok={True}
+  11111: original=0, fixed=0, norule=0  eval_ok={None}
+  max size per encoding: {'original': 7, 'fixed': 7, 'norule': 7}  identical across encodings: True
+== [D1] CODE-05: force the 4-gate T2_3 circuit in each topological order
+   {'order': ('A', 'B', 'D', 'out'), 'pairs': [(0, 1), (0, 1), (2, 3), (4, 5)], 'original': 'UNSAT (circuit excluded)', 'fixed': 'SAT (circuit allowed)', 'norule': 'SAT (circuit allowed)'}
+   {'order': ('A', 'D', 'B', 'out'), 'pairs': [(0, 1), (2, 3), (0, 1), (4, 5)], 'original': 'UNSAT (circuit excluded)', 'fixed': 'UNSAT (circuit excluded)', 'norule': 'SAT (circuit allowed)'}
+   {'order': ('B', 'A', 'D', 'out'), 'pairs': [(0, 1), (0, 1), (2, 4), (3, 5)], 'original': 'UNSAT (circuit excluded)', 'fixed': 'SAT (circuit allowed)', 'norule': 'SAT (circuit allowed)'}

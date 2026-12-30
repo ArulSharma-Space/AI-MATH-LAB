@@ -1,0 +1,31 @@
+[X1] exhaustive 0-1 check of single columnsort levels (ed_local.build(e, e-1))
+    {'e': 4, 's': 2, 'r': 8, 'ops': 9, 'count_vectors': 81, 'inputs_covered': '2^16', 'violations': 0, 'seconds': 0.0}
+    {'e': 5, 's': 2, 'r': 16, 'ops': 9, 'count_vectors': 289, 'inputs_covered': '2^32', 'violations': 0, 'seconds': 0.0}
+    {'e': 6, 's': 2, 'r': 32, 'ops': 9, 'count_vectors': 1089, 'inputs_covered': '2^64', 'violations': 0, 'seconds': 0.0}
+    {'e': 7, 's': 4, 'r': 32, 'ops': 17, 'count_vectors': 1185921, 'inputs_covered': '2^128', 'violations': 0, 'seconds': 4.3}
+    {'e': 8, 's': 4, 'r': 64, 'ops': 17, 'count_vectors': 17850625, 'inputs_covered': '2^256', 'violations': 0, 'seconds': 198.6}
+[X2] gate-level ED circuits inside Proposition B's range (4 <= tau < e)
+    {'e': 5, 'm': 32, 'l': 8, 'tau': 4, 'n': 256, 'gates': 1056, 'gates_formula': 1056, 'max_fanin': 128, 'fanin_bound_2tau_l': 128, 'bound_n4D_2m': 1088, 'D': 1, 'cases': {'distinct': 50, 'one_duplicate': 50, 'near_miss': 50, 'dup_adjacent': 50, 'dup_far': 50}, 'agree': {'distinct': 50, 'one_duplicate': 50, 'near_miss': 50, 'dup_adjacent': 50, 'dup_far': 50}, 'all_agree': True, 'seconds': 2.1}
+    {'e': 6, 'm': 64, 'l': 8, 'tau': 4, 'n': 512, 'gates': 7488, 'gates_formula': 7488, 'max_fanin': 128, 'fanin_bound_2tau_l': 128, 'bound_n4D_2m': 8320, 'D': 2, 'cases': {'distinct': 20, 'one_duplicate': 20, 'near_miss': 20, 'dup_adjacent': 20, 'dup_far': 20}, 'agree': {'distinct': 20, 'one_duplicate': 20, 'near_miss': 20, 'dup_adjacent': 20, 'dup_far': 20}, 'all_agree': True, 'seconds': 6.7}
+    {'e': 6, 'm': 64, 'l': 9, 'tau': 5, 'n': 576, 'gates': 2368, 'gates_formula': 2368, 'max_fanin': 288, 'fanin_bound_2tau_l': 288, 'bound_n4D_2m': 2432, 'D': 1, 'cases': {'distinct': 20, 'one_duplicate': 20, 'near_miss': 20, 'dup_adjacent': 20, 'dup_far': 20}, 'agree': {'distinct': 20, 'one_duplicate': 20, 'near_miss': 20, 'dup_adjacent': 20, 'dup_far': 20}, 'all_agree': True, 'seconds': 4.1}
+[X3] large-n table: fan-in actually achieved vs the row's target
+    {'e': 20, 'label': 'n^(1/2)', 'tau': 7, 'target': 6476.3, 'fanin': 5120, 'meets_target': True, 'inside_PropB': True}
+    {'e': 20, 'label': 'n^(1/4)', 'tau': 3, 'target': 80.5, 'fanin': 320, 'meets_target': False, 'inside_PropB': False}
+    {'e': 20, 'label': 'n^(1/8)', 'tau': 3, 'target': 9.0, 'fanin': 320, 'meets_target': False, 'inside_PropB': False}
+    {'e': 20, 'label': '2^sqrt(log n)', 'tau': 3, 'target': 32.7, 'fanin': 320, 'meets_target': False, 'inside_PropB': False}
+    {'e': 20, 'label': '(log n)^2', 'tau': 4, 'target': 641.2, 'fanin': 640, 'meets_target': True, 'inside_PropB': True}
+    {'e': 30, 'label': 'n^(1/2)', 'tau': 12, 'target': 253819.8, 'fanin': 245760, 'meets_target': True, 'inside_PropB': True}
+    {'e': 30, 'label': 'n^(1/4)', 'tau': 3, 'target': 503.8, 'fanin': 480, 'meets_target': True, 'inside_PropB': False}
+    {'e': 30, 'label': 'n^(1/8)', 'tau': 3, 'target': 22.4, 'fanin': 480, 'meets_target': False, 'inside_PropB': False}
+    {'e': 30, 'label': '2^sqrt(log n)', 'tau': 3, 'target': 63.7, 'fanin': 480, 'meets_target': False, 'inside_PropB': False}
+    {'e': 30, 'label': '(log n)^2', 'tau': 4, 'target': 1289.3, 'fanin': 960, 'meets_target': True, 'inside_PropB': True}
+    {'e': 40, 'label': 'n^(1/2)', 'tau': 16, 'target': 9378748.9, 'fanin': 5242880, 'meets_target': True, 'inside_PropB': True}
+    {'e': 40, 'label': 'n^(1/4)', 'tau': 5, 'target': 3062.5, 'fanin': 2560, 'meets_target': True, 'inside_PropB': True}
+    {'e': 40, 'label': 'n^(1/8)', 'tau': 3, 'target': 55.3, 'fanin': 640, 'meets_target': False, 'inside_PropB': False}
+    {'e': 40, 'label': '2^sqrt(log n)', 'tau': 3, 'target': 111.9, 'fanin': 640, 'meets_target': False, 'inside_PropB': False}
+    {'e': 40, 'label': '(log n)^2', 'tau': 4, 'target': 2145.7, 'fanin': 1280, 'meets_target': True, 'inside_PropB': True}
+    {'e': 60, 'label': 'n^(1/2)', 'tau': 26, 'target': 11762252358.8, 'fanin': 8053063680, 'meets_target': True, 'inside_PropB': True}
+    {'e': 60, 'label': 'n^(1/4)', 'tau': 9, 'target': 108453.9, 'fanin': 61440, 'meets_target': True, 'inside_PropB': True}
+    {'e': 60, 'label': 'n^(1/8)', 'tau': 3, 'target': 329.3, 'fanin': 960, 'meets_target': False, 'inside_PropB': False}
+    {'e': 60, 'label': '2^sqrt(log n)', 'tau': 3, 'target': 290.0, 'fanin': 960, 'meets_target': False, 'inside_PropB': False}
+    {'e': 60, 'label': '(log n)^2', 'tau': 5, 'target': 4476.5, 'fanin': 3840, 'meets_target': True, 'inside_PropB': True}

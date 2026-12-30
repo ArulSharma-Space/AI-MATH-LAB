@@ -1,0 +1,12 @@
+m t | weak orders | queries | exact optimum | lemma bound ceil(log2 m!/log2 t!) | optimum >= bound?
+2 2 |     3 |   1 | 1 | 1 | True
+3 2 |    13 |   3 | 3 | 3 | True
+3 3 |    13 |   4 | 1 | 1 | True
+4 2 |    75 |   6 | 5 | 5 | True
+4 3 |    75 |  10 | 3 | 2 | True
+4 4 |    75 |  11 | 1 | 1 | True
+5 3 |   541 |  20 | 4 | 3 | True
+5 4 |   541 |  25 | 3 | 2 | True
+5 5 |   541 |  26 | 1 | 1 | True
+5 2 |   541 |  10 | 7 | 7 | True
+exit=0 wall=1s

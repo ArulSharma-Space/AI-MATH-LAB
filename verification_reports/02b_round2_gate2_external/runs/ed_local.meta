@@ -1,0 +1,7 @@
+command: python3 -B ed_local.py
+workdir: /home/claude/gate2/work/r1
+timeout_s: 1200
+start_utc: 2026-12-30T01:03:56Z
+end_utc: 2026-12-30T01:04:46Z
+exit_status: 0
+wall_s: 49.1

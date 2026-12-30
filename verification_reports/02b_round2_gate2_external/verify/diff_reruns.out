@@ -1,0 +1,6 @@
+ed_local (all text): IDENTICAL (37 vs 37 lines)
+e1 (all columns except seconds): IDENTICAL (13 vs 13 lines)
+   e1 G2 rows beyond R1: []
+e2 (timings removed): IDENTICAL (27 vs 27 lines)
+e2b+extend (n, solved, median conflicts): IDENTICAL (14 vs 14 lines)
+   G2 rows beyond R1: ['     240       5/5            3816696      63.98   |  0.0040']

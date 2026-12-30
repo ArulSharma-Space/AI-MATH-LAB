@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below. It is an unreviewed audit-and-reproduction record, not a peer-reviewed publication."
+title: "AI-MATH-LAB: audit and reproduction of small Boolean circuit complexity results"
+authors:
+  - family-names: Sharma
+    given-names: Arul
+date-released: 2026-12-30
+repository-code: "https://github.com/ArulSharma-Space/AI-MATH-LAB"

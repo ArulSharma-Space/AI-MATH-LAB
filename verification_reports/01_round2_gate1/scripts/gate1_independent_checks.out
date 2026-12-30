@@ -1,0 +1,5 @@
+A1 ok: 3175 triples, lengths match, injective, decoder recovers (i,c,x), space bound < length
+B1, B2 ok for 4 <= e < 400
+B3 ok for 5 <= e < 200, 4 <= tau < e; max W / (2^e * 4R^gamma) = 0.983
+B3 spot values (tau,e)->W: {(3, 5): 464, (3, 6): 3376, (4, 8): 14176, (6, 12): 244096} D(3,8)= 4
+B4 ok: the construction's W exceeds the B' counting limit in all sampled cases (consistency, not proof)

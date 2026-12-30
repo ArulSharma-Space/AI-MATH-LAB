@@ -1,0 +1,5 @@
+# run from AI-MATH-LAB/ ; outdir is local /tmp/t2_5 (fast disk), results copied here afterwards
+python3 -I python/t2_exact.py 5 10 experiments/2026-12-30_T2_5_exact /tmp/tools/cadical/build/cadical /tmp/tools/drat-trim/drat-trim 5400
+python3 -I python/t2_exact.py 5 9 /tmp/t2_5 /tmp/tools/cadical/build/cadical /tmp/tools/drat-trim/drat-trim 5400
+python3 -I python/t2_exact.py 5 8 /tmp/t2_5 /tmp/tools/cadical/build/cadical /tmp/tools/drat-trim/drat-trim 5400
+python3 -I python/t2_exact.py 5 7 /tmp/t2_5 /tmp/tools/cadical/build/cadical /tmp/tools/drat-trim/drat-trim 5400

@@ -1,0 +1,6 @@
+[1a] random planted 3-CNF, 300 trials (1 s): proof of UNSAT G replayed on satisfiable F accepted 0 times (must be 0); accepted on G itself 300/300
+[1b] T2_3 s=3: 16 satisfiable weakenings of the real CNF; proof rejected on 16/16 (must be all)
+[1b] T2_4 s=4: 4 satisfiable weakenings of the real CNF; proof rejected on 4/4 (must be all)
+[1b] T2_4 s=5: 14 satisfiable weakenings of the real CNF; proof rejected on 14/14 (must be all)
+[2] 175 certified UNSAT CNFs rebuilt (clause counts identical to the certification runs); MiniSat 2.2 and Glucose 4 both UNSAT on 175, disagreement on 0; slowest single solve 8.5 s; total 42 s
+[1c] 150 non-trivial trials (n = 60-100; 0 near-trivial instances skipped), 5 s: added lemmas per proof median 286, max 1300; accepted on satisfiable F: 0 (must be 0); accepted on UNSAT G: 150/150

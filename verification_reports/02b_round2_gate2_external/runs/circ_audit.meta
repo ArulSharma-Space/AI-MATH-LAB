@@ -1,0 +1,7 @@
+command: python3 -B circ_audit.py /home/claude/gate2/work/pvnp /home/claude/gate2/runs/circ_audit.json
+workdir: /home/claude/gate2/scripts
+timeout_s: 3600
+start_utc: 2026-12-30T01:40:30Z
+end_utc: 2026-12-30T01:41:49Z
+exit_status: 0
+wall_s: 79.0

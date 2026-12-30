@@ -1,0 +1,11 @@
+--- PvsNP_Round1.lean
++++ mutB_shape.lean
+@@ -115,7 +115,7 @@
+ /-- Columnsort's preconditions, in exponent form, for `e ≥ 4`:
+ at least two columns, `r ≥ 2 s^2` (which gives Leighton's `r ≥ 2 (s-1)^2`), and `s ∣ r`. -/
+ theorem shape (e : Nat) (h : 4 ≤ e) :
+-    1 ≤ a e ∧ 2 * a e + 1 ≤ e - a e ∧ a e ≤ e - a e := by
++    1 ≤ a e ∧ 2 * a e + 2 ≤ e - a e ∧ a e ≤ e - a e := by
+   unfold a; omega
+ 
+ /-- The exponent shrinks geometrically: `3 (e' - 3) ≤ 2 (e - 3)` with `e' = e - a e`. -/

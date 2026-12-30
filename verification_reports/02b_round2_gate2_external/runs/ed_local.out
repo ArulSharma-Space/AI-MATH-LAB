@@ -1,0 +1,37 @@
+[1] 0-1 principle, all 65536 inputs, 16 keys: PASS (9 sorter ops)
+[2] N=2^5, tau=3: sorts 600 random inputs PASS; work W=464 (= recurrence), depth D=2, W/N=14.50 <= 4^D=16, largest sorter=8 keys
+[2] N=2^6, tau=3: sorts 600 random inputs PASS; work W=3376 (= recurrence), depth D=3, W/N=52.75 <= 4^D=64, largest sorter=8 keys
+[2] N=2^7, tau=3: sorts 600 random inputs PASS; work W=7088 (= recurrence), depth D=3, W/N=55.38 <= 4^D=64, largest sorter=8 keys
+[2] N=2^8, tau=3: sorts 600 random inputs PASS; work W=51568 (= recurrence), depth D=4, W/N=201.44 <= 4^D=256, largest sorter=8 keys
+[2] N=2^8, tau=4: sorts 600 random inputs PASS; work W=14176 (= recurrence), depth D=3, W/N=55.38 <= 4^D=64, largest sorter=16 keys
+[2] N=2^10, tau=3: sorts 600 random inputs PASS; work W=226480 (= recurrence), depth D=4, W/N=221.17 <= 4^D=256, largest sorter=8 keys
+[2] N=2^10, tau=5: sorts 600 random inputs PASS; work W=16384 (= recurrence), depth D=2, W/N=16.00 <= 4^D=16, largest sorter=32 keys
+[2] N=2^12, tau=4: sorts 120 random inputs PASS; work W=993568 (= recurrence), depth D=4, W/N=242.57 <= 4^D=256, largest sorter=16 keys
+[2] N=2^12, tau=6: sorts 120 random inputs PASS; work W=244096 (= recurrence), depth D=3, W/N=59.59 <= 4^D=64, largest sorter=64 keys
+[3] gate-level ED circuit m=16, l=4: 272 gates (= formula), max fan-in 32, n=64, size/n=4.25; agrees with brute force on 400/400 inputs (200 distinct, 200 with a collision)
+[3] gate-level ED circuit m=16, l=6: 400 gates (= formula), max fan-in 48, n=96, size/n=4.17; agrees with brute force on 400/400 inputs (200 distinct, 200 with a collision)
+[3] gate-level ED circuit m=32, l=5: 2352 gates (= formula), max fan-in 40, n=160, size/n=14.70; agrees with brute force on 400/400 inputs (200 distinct, 200 with a collision)
+[3] gate-level ED circuit m=64, l=4: 13569 gates (= formula), max fan-in 32, n=256, size/n=53.00; agrees with brute force on 400/400 inputs (0 distinct, 400 with a collision)
+[4] gamma = log_(3/2) 4 = 3.4190
+     e   n(bits)      fan-in target   tau  actual fan-in   size/n   (limit for any sorting-network build)/n  depth
+     20  4.194e+07         n^(1/2)     7           5120    64.03      2.65    3
+     20  4.194e+07         n^(1/4)     3            320  3538.65      6.19    6
+     20  4.194e+07         n^(1/8)     3            320  3538.65      6.19    6
+     20  4.194e+07   2^sqrt(log n)     3            320  3538.65      6.19    6
+     20  4.194e+07       (log n)^2     4            640   974.49      4.64    5
+     30  6.442e+10         n^(1/2)    12         245760    64.02      2.38    3
+     30  6.442e+10         n^(1/4)     3            480  49676.47      9.52    8
+     30  6.442e+10         n^(1/8)     3            480  49676.47      9.52    8
+     30  6.442e+10   2^sqrt(log n)     3            480  49676.47      9.52    8
+     30  6.442e+10       (log n)^2     4            960  13656.38      7.14    7
+     40  8.796e+13         n^(1/2)    16        5242880    64.01      2.41    3
+     40  8.796e+13         n^(1/4)     5           2560  4093.00      7.71    6
+     40  8.796e+13         n^(1/8)     3            640  56458.08     12.85    8
+     40  8.796e+13   2^sqrt(log n)     3            640  56458.08     12.85    8
+     40  8.796e+13       (log n)^2     4           1280  15546.18      9.64    7
+     60  1.384e+20         n^(1/2)    26     8053063680    64.01      2.25    3
+     60  1.384e+20         n^(1/4)     9          61440  1024.01      6.51    5
+     60  1.384e+20         n^(1/8)     3            960  225832.29     19.52    9
+     60  1.384e+20   2^sqrt(log n)     3            960  225832.29     19.52    9
+     60  1.384e+20       (log n)^2     5           3840  16371.96     11.71    7
+[5] size <= 4n((e-3)/(tau-3))^gamma + 2m checked for all 5<=e<80, 4<=tau<e (max ratio 0.888); depth bound checked

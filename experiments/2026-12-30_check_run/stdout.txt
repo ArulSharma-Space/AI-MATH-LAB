@@ -1,0 +1,10 @@
+== 1. originals unchanged
+OK
+== 2. Lean files compile, no sorry
+'c4_correct' depends on axioms: [propext, Classical.choice]
+'c5_correct' depends on axioms: [propext, Classical.choice]
+'c5_wf' depends on axioms: [propext, Classical.choice]
+== 3. fast SAT check: C(T2_4) = 7 (s=6 UNSAT with DRAT, s=7 SAT)
+s=6 UNSAT VERIFIED
+s=7 SAT PASS
+ALL CHECKS PASSED

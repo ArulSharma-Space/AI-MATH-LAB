@@ -1,0 +1,12 @@
+mutB_shape.lean:119:12: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≤ -1
+where
+ b := Lean.Omega.bmod_div_term 3 [0, 0, 3, -2]
+  (Lean.Omega.Coeffs.ofList [↑e, ↑(e - 1) / 3, ↑(e - (e - 1) / 3), ↑(e - 1)])
+'PvsNP.Abstract.P_eq_NP_iff' does not depend on any axioms
+'PvsNP.ED.nodup_iff_adjDistinct' depends on axioms: [propext]
+'PvsNP.ED.injective_iff_groupPairs' does not depend on any axioms
+'PvsNP.Columnsort.W_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.D_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.W_le_of' depends on axioms: [propext, Classical.choice, Quot.sound]

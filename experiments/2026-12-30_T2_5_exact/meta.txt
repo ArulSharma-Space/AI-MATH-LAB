@@ -1,0 +1,6 @@
+started Wed Dec 30 04:37:09 UTC 2026
+s7-9 started Wed Dec 30 04:37:37 UTC 2026
+s=7: UNSAT, DRAT VERIFIED (solve 9.0 s, check 9.9 s). Certificate in certificates/.
+s=8: UNSAT, DRAT VERIFIED (solve 411.6 s, check 613.3 s). Certificate T2_5_s8.drat.xz (151 MB) kept in the project folder only (over GitHub's 100 MB limit).
+s=9: INTERRUPTED ~05:27 UTC after ~50 min (the session's worker restarted and killed it). No answer. Partial proof (5.3 GB) deleted.
+s=10: SAT, circuit independently checked; also Lean-checked (lean/T2Circuits.lean).

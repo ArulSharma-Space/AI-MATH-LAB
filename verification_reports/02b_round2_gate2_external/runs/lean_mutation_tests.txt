@@ -1,0 +1,8 @@
+M1_PvNP_lastgate_or_to_and: exit=1 errors=1 first: mut/M1_PvNP_lastgate_or_to_and.lean:81:2: error: Tactic `decide` proved that the proposition
+M2_PvNP_size_21_to_20: exit=1 errors=1 first: mut/M2_PvNP_size_21_to_20.lean:75:55: error: Tactic `decide` proved that the proposition
+M3_PvNP_rowgate_input_swap: exit=1 errors=1 first: mut/M3_PvNP_rowgate_input_swap.lean:81:2: error: Tactic `decide` proved that the proposition
+M4_R1_W_coeff_3_to_4: exit=1 errors=5 first: mut/M4_R1_W_coeff_3_to_4.lean:154:99: error: unsolved goals
+M5_R1_a_def_div2: exit=1 errors=6 first: mut/M5_R1_a_def_div2.lean:119:12: error: omega could not prove the goal:
+M6_R1_guard_464_to_465: exit=1 errors=1 first: mut/M6_R1_guard_464_to_465.lean:267:0: error: Expression
+M7_R1_sorted_desc: exit=1 errors=2 first: mut/M7_R1_sorted_desc.lean:82:29: error: Type mismatch
+M4b_R1_W_coeff_consistent: exit=1 errors at lines: 228 267 268 269 270 

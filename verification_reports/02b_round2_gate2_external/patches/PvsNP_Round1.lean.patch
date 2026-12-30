@@ -1,0 +1,44 @@
+--- ../round1_originals/PvsNP_Round1.lean	2026-12-30 01:35:45.051304381 +0530
++++ PvsNP_Round1_patched.lean	2026-12-30 06:41:27.319561732 +0530
+@@ -263,19 +263,35 @@
+   Nat.le_trans (W_le τ e) (Nat.mul_le_mul_left _ (Nat.pow_le_pow_right (by decide) (D_le τ j e h)))
+ 
+ /- Sanity checks against the Python recurrence (`ed_local.py`, part [2]).
+-`#guard` evaluates with compiled code (a test, not a proof). -/
+-#guard W 3 5 = 464
+-#guard W 3 6 = 3376
+-#guard W 4 8 = 14176
+-#guard W 6 12 = 244096
+-#guard D 3 8 = 4
++Gate 2 patch: the original `#guard` tests ran compiled code (tests, not proofs). They are
++now theorems checked by the kernel; `simp` unfolds the well-founded definitions using their
++equation lemmas, with no `native_decide`. -/
++theorem W_3_5 : W 3 5 = 464 := by simp (config := { decide := true }) [W, a]
++theorem W_3_6 : W 3 6 = 3376 := by simp (config := { decide := true }) [W, a]
++theorem W_4_8 : W 4 8 = 14176 := by simp (config := { decide := true }) [W, a]
++theorem W_6_12 : W 6 12 = 244096 := by simp (config := { decide := true }) [W, a]
++theorem D_3_8 : D 3 8 = 4 := by simp (config := { decide := true }) [D, a]
+ 
+ end Columnsort
+ end PvsNP
+ 
++-- Gate 2 patch: axioms of every theorem (the original printed 6 of 14)
+ #print axioms PvsNP.Abstract.P_eq_NP_iff
+ #print axioms PvsNP.ED.nodup_iff_adjDistinct
+ #print axioms PvsNP.ED.injective_iff_groupPairs
++#print axioms PvsNP.Columnsort.shape
++#print axioms PvsNP.Columnsort.shrink
++#print axioms PvsNP.Columnsort.D_base
++#print axioms PvsNP.Columnsort.D_step
++#print axioms PvsNP.Columnsort.W_base
++#print axioms PvsNP.Columnsort.W_step
++#print axioms PvsNP.Columnsort.D_mono
++#print axioms PvsNP.Columnsort.pred_mul_add
+ #print axioms PvsNP.Columnsort.W_le
+ #print axioms PvsNP.Columnsort.D_le
+ #print axioms PvsNP.Columnsort.W_le_of
++#print axioms PvsNP.Columnsort.W_3_5
++#print axioms PvsNP.Columnsort.W_3_6
++#print axioms PvsNP.Columnsort.W_4_8
++#print axioms PvsNP.Columnsort.W_6_12
++#print axioms PvsNP.Columnsort.D_3_8

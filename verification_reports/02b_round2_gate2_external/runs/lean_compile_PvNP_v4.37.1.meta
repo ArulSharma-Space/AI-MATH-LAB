@@ -1,0 +1,5 @@
+file: PvNP.lean
+toolchain: v4.37.1
+command: lean PvNP.lean
+exit_status: 0
+wall_s: 24.5

@@ -1,0 +1,22 @@
+mut/M4_R1_W_coeff_3_to_4.lean:154:99: error: unsolved goals
+τ e : Nat
+h : ¬Base τ e
+⊢ 4 * 2 ^ a e * W τ (e - a e) = 3 * 2 ^ a e * W τ (e - a e)
+mut/M4_R1_W_coeff_3_to_4.lean:267:0: error: Expression
+  decide (W 3 5 = 464)
+did not evaluate to `true`
+mut/M4_R1_W_coeff_3_to_4.lean:268:0: error: Expression
+  decide (W 3 6 = 3376)
+did not evaluate to `true`
+mut/M4_R1_W_coeff_3_to_4.lean:269:0: error: Expression
+  decide (W 4 8 = 14176)
+did not evaluate to `true`
+mut/M4_R1_W_coeff_3_to_4.lean:270:0: error: Expression
+  decide (W 6 12 = 244096)
+did not evaluate to `true`
+'PvsNP.Abstract.P_eq_NP_iff' does not depend on any axioms
+'PvsNP.ED.nodup_iff_adjDistinct' depends on axioms: [propext]
+'PvsNP.ED.injective_iff_groupPairs' does not depend on any axioms
+'PvsNP.Columnsort.W_le' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.D_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.W_le_of' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

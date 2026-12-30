@@ -1,0 +1,53 @@
+--- ../pvnp/PvNP.lean	2026-12-30 05:47:22.000000000 +0530
++++ PvNP_patched.lean	2026-12-30 06:41:27.319478454 +0530
+@@ -2,8 +2,12 @@
+   Machine-checked facts for the P vs NP project (core Lean 4, no Mathlib).
+   1. Grid lemma behind the 2n + O(sqrt n) circuit for "at least two ones".
+   2. A 21-gate fan-in-2 circuit computing T2 on 9 inputs, checked on all 512 inputs.
+-  3. Razborov-Rudich combinatorial core: a large property that (almost) never holds on
+-     pseudorandom truth tables gives a distinguisher with advantage >= density - error.
++  3. A fraction inequality (`rr_core`) of the kind used inside the Razborov-Rudich
++     distinguisher argument. It mentions no truth tables, pseudorandom functions, circuits
++     or running times, so it is NOT a formalisation of the natural-proofs barrier.
++  Gate 2 patch: adds `wellFormed` and `t2Circuit9_wellFormed` (every gate reads only inputs
++  x0..x8 or earlier gates, so the `getD ... false` default in `evalGates` is never used),
++  and prints the axioms of every theorem.
+ -/
+ 
+ /-! ## 1. Grid lemma -/
+@@ -80,6 +84,23 @@
+     ∀ x : Fin 512, (evalGates x.val t2Circuit9 #[]).back! = decide (2 ≤ popcount x.val) := by
+   decide +kernel
+ 
++/-- A reference is legal at gate position `k` if it names an input `x_i` with `i < n`
++or a gate `j` that comes earlier (`j < k`). -/
++def Node.okAt (n k : Nat) : Node → Bool
++  | .inp i => decide (i < n)
++  | .gate j => decide (j < k)
++
++/-- Every gate reads only legal references (checked position by position). -/
++def wfAux (n : Nat) : Nat → List Gate → Bool
++  | _, [] => true
++  | k, g :: gs => g.a.okAt n k && g.b.okAt n k && wfAux n (k + 1) gs
++
++def wellFormed (n : Nat) (gs : List Gate) : Bool := wfAux n 0 gs
++
++/-- `t2Circuit9` has no forward, self or out-of-range references, so `evalGates` never falls
++back to its default value `false` when evaluating it. -/
++theorem t2Circuit9_wellFormed : wellFormed 9 t2Circuit9 = true := by decide
++
+ /-! ## 3. Razborov-Rudich combinatorial core -/
+ 
+ /-- Let `all` list every truth table once and `prf` list the truth tables of a
+@@ -111,3 +132,11 @@
+   refine ⟨?_, hLarge⟩
+   rw [List.countP_eq_zero]
+   intro y hy; simp [hUseful y hy]
++
++-- Gate 2 patch: axioms of every theorem
++#print axioms grid_lemma
++#print axioms t2Circuit9_size
++#print axioms t2Circuit9_correct
++#print axioms t2Circuit9_wellFormed
++#print axioms rr_core
++#print axioms rr_core_exact

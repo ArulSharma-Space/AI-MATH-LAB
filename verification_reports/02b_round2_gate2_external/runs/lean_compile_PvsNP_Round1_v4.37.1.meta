@@ -1,0 +1,5 @@
+file: PvsNP_Round1.lean
+toolchain: v4.37.1
+command: lean PvsNP_Round1.lean
+exit_status: 0
+wall_s: 2.6

@@ -1,0 +1,3 @@
+mut/M1_PvNP_lastgate_or_to_and.lean:81:2: error: Tactic `decide` proved that the proposition
+  ∀ (x : Fin 512), (evalGates (↑x) t2Circuit9 #[]).back! = decide (2 ≤ popcount ↑x)
+is false

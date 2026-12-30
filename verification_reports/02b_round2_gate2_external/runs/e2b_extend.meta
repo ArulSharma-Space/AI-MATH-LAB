@@ -1,0 +1,7 @@
+command: python3 -B e2b_extend.py
+workdir: /home/claude/gate2/work/r1
+timeout_s: 1500
+start_utc: 2026-12-30T01:04:48Z
+end_utc: 2026-12-30T01:17:04Z
+exit_status: 0
+wall_s: 735.7

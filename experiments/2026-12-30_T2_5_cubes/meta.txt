@@ -1,0 +1,6 @@
+start 2026-12-30 ~05:50 UTC, end 07:58 UTC, exit 0, 4 parallel workers.
+Split: 15 cubes "gate 1 reads pair p" (selector vars 46..60) + 1 cube "gate 1 reads no pair". They cover all assignments.
+Result: all 16 cubes UNSAT, each with a drat-trim "s VERIFIED" proof (sizes 74 B to 3.0 GB; solve 0-1695 s, check 0-2695 s per cube).
+Proof files were deleted after checking (about 30 GB in total; too large to keep). Re-running command.txt regenerates them.
+Conclusion: no B2 circuit with 9 gates computes T2_5 under the encoding. With s = 7, 8 (experiments/2026-12-30_T2_5_exact)
+the smaller sizes are also excluded (s <= 6 also follow from Schnorr's 2n - 3 = 7 bound; s = 7 and 8 are certified directly).

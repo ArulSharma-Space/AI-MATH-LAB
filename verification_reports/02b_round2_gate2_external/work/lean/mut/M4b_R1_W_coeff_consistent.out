@@ -1,0 +1,68 @@
+mut/M4b_R1_W_coeff_consistent.lean:228:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  t ≥ 1
+  s ≥ 0
+  r ≥ 0
+  r ≥ 0
+  q ≥ 0
+  p ≥ 0
+  p - q ≥ 0
+  p - r ≤ 0
+  o ≥ 0
+  o - 3*r ≤ 0
+  n ≥ 0
+  m ≥ 0
+  m - n ≤ 0
+  2*m + q - 4*r + s ≥ 1
+  2*m + p - r ≤ 0
+  2*m + o + q - 4*r ≤ 0
+  l ≥ 0
+  l + p - r ≤ 0
+  k ≥ 0
+  j ≥ 0
+  j - k ≥ 0
+  i ≥ 0
+  g ≥ 0
+  f ≥ 1
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 0
+  b ≥ 0
+  b ≥ 0
+  b + t ≥ 3
+where
+ b := ↑(e - (a e + 1))
+ c := ↑(D τ (e - a e))
+ d := ↑(D τ (e - a e - 1))
+ f := ↑A
+ g := ↑A * ↑P
+ i := ↑Q
+ j := ↑X
+ k := ↑X'
+ l := ↑W1
+ m := ↑W2
+ n := ↑Q * ↑X'
+ o := ↑(3 * A) * ↑W1
+ p := ↑(A - 1) * ↑Y
+ q := ↑(A - 1) * ↑W1
+ r := ↑A * ↑Y
+ s := ↑(4 * A) * ↑W1
+ t := ↑(a e)
+mut/M4b_R1_W_coeff_consistent.lean:267:0: error: Expression
+  decide (W 3 5 = 464)
+did not evaluate to `true`
+mut/M4b_R1_W_coeff_consistent.lean:268:0: error: Expression
+  decide (W 3 6 = 3376)
+did not evaluate to `true`
+mut/M4b_R1_W_coeff_consistent.lean:269:0: error: Expression
+  decide (W 4 8 = 14176)
+did not evaluate to `true`
+mut/M4b_R1_W_coeff_consistent.lean:270:0: error: Expression
+  decide (W 6 12 = 244096)
+did not evaluate to `true`
+'PvsNP.Abstract.P_eq_NP_iff' does not depend on any axioms
+'PvsNP.ED.nodup_iff_adjDistinct' depends on axioms: [propext]
+'PvsNP.ED.injective_iff_groupPairs' does not depend on any axioms
+'PvsNP.Columnsort.W_le' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.D_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PvsNP.Columnsort.W_le_of' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

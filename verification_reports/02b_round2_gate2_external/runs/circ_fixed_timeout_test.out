@@ -1,0 +1,4 @@
+T2_5, s=9, timeout=5 s: returned 'UNKNOWN' after 5.1 s
+T2_3, s=4, timeout=5 s: circuit returned = True, correct on all inputs = True (0.01 s)
+T2_3, s=3, timeout=5 s: returned None (UNSAT inside the limit) (0.01 s)
+no timeout (default path): circuit returned = True

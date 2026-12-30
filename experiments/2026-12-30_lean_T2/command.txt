@@ -1,0 +1,3 @@
+lean lean/T2Circuits.lean                       # main file
+# mutation A: last gate of c5 table (1,1,1) -> (1,1,0); expected: decide fails on c5_correct
+# mutation B: target T2 5 x -> T2 5 (x+1);           expected: decide fails on c5_correct

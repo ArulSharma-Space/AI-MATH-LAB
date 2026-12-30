@@ -1,0 +1,54 @@
+--- ../pvnp/circ.py	2026-12-30 05:47:22.000000000 +0530
++++ circ_fixed.py	2026-12-30 07:10:19.232901411 +0530
+@@ -65,17 +65,36 @@
+         for p, sp in sel[i].items():
+             for q, sq in sel[i+1].items():
+                 if g in q: continue
+-                if q <= p: cls.append([-sp, -sq])
++                if q < p: cls.append([-sp, -sq])   # Gate 2 fix: was `q <= p` (CODE-05)
+     # symmetry breaking 2: for a symmetric function the first gate reads two inputs; relabel them x0, x1.
+     if symmetric and s >= 1:
+         cls.append([sel[0][(0,1)]])
+     # output
+     for t in range(N):
+         cls.append([val[s-1][t]] if tt[t] else [-val[s-1][t]])
+-    with Solver(name=solver, bootstrap_with=cls) as S:
+-        ok = S.solve()
+-        if not ok: return None
+-        m = set(l for l in S.get_model() if l > 0)
++    if timeout is None:
++        with Solver(name=solver, bootstrap_with=cls) as S:
++            ok = S.solve()
++            model = S.get_model() if ok else None
++    else:
++        # Gate 2 fix (CODE-08): `timeout` was accepted but ignored. PySAT's CaDiCaL backends do not
++        # support interrupt(), so the solve runs in a child process that is killed at the limit.
++        import multiprocessing as mp
++        def _work(conn):
++            with Solver(name=solver, bootstrap_with=cls) as S:
++                r = S.solve()
++                conn.send((r, S.get_model() if r else None))
++        ctx = mp.get_context('fork')
++        recv, send = ctx.Pipe(duplex=False)
++        proc = ctx.Process(target=_work, args=(send,)); proc.start(); send.close()
++        if recv.poll(timeout):
++            ok, model = recv.recv(); proc.join()
++        else:
++            proc.kill(); proc.join()
++            return 'UNKNOWN'
++    if not ok: return None
++    if True:
++        m = set(l for l in model if l > 0)
+         circ = []
+         for i in range(s):
+             jk = [p for p, v in sel[i].items() if v in m][0]
+@@ -99,6 +118,9 @@
+     for s in range(1, smax+1):
+         t0 = time.time()
+         c = find_circuit(n, tt, s, symmetric=symmetric)
++        if c == 'UNKNOWN':  # Gate 2 fix: a timeout is not an UNSAT answer
++            if verbose: print(f'  s={s} UNKNOWN (timeout) {time.time()-t0:.1f}s', flush=True)
++            return None, 'UNKNOWN'
+         if verbose: print(f'  s={s} {"SAT" if c else "UNSAT"} {time.time()-t0:.1f}s', flush=True)
+         if c:
+             assert all(eval_circuit(n, c, t) == tt[t] for t in range(1<<n)), 'verification failed'

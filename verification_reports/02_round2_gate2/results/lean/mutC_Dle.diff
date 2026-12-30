@@ -1,0 +1,11 @@
+--- PvsNP_Round1.lean
++++ mutC_Dle.lean
+@@ -229,7 +229,7 @@
+ 
+ /-- Depth bound with no logarithms: `2^j (e-3) ≤ 3^j (τ-3)` forces depth `≤ j`.
+ (So `D ≤ ⌈log_{3/2}((e-3)/(τ-3))⌉`.) -/
+-theorem D_le (τ : Nat) : ∀ j e, 2 ^ j * (e - 3) ≤ 3 ^ j * (τ - 3) → D τ e ≤ j := by
++theorem D_le (τ : Nat) : ∀ j e, 2 ^ j * (e - 3) ≤ 3 ^ j * (τ - 3) → D τ e < j := by
+   intro j
+   induction j with
+   | zero =>

@@ -1,0 +1,3 @@
+mut/M3_PvNP_rowgate_input_swap.lean:81:2: error: Tactic `decide` proved that the proposition
+  ∀ (x : Fin 512), (evalGates (↑x) t2Circuit9 #[]).back! = decide (2 ≤ popcount ↑x)
+is false

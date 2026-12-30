@@ -1,0 +1,10 @@
+# Changelog
+
+## 2026-12-30
+- Repository created (private). Round 1 originals copied byte-identical into `original/` with SHA256SUMS.
+- Claim registry (`claims/claims.yaml`) with the Round 1/2 claims plus new LAB-* claims.
+- New experiments: exact B2 size of T2₅ (s = 7, 8 UNSAT with checked DRAT proofs; s = 10 SAT); cube-and-conquer rerun of s = 9: all 16 pieces UNSAT with checked proofs, so C(T2₅) = 10 (a reproduction of a known value).
+- New Lean file `lean/T2Circuits.lean`: kernel-checked circuits for T2₄ (7 gates) and T2₅ (10 gates).
+- Literature register started (Knuth's 5-input computation; aristk/boolean-circuits table).
+- Added frozen Round 2 audit documents and the complete external Gate 2 bundle under `verification_reports/`.
+- Reorganised into the layout described in README §2.

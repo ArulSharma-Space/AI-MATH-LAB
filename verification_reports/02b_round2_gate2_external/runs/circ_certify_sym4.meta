@@ -1,0 +1,7 @@
+command: python3 -B circ_certify_sym4.py /home/claude/gate2/work/pvnp /home/claude/gate2/runs/circ_audit.json /home/claude/gate2/runs/circ_certify_sym4.json
+workdir: /home/claude/gate2/scripts
+timeout_s: 3600
+start_utc: 2026-12-30T01:32:55Z
+end_utc: 2026-12-30T01:50:34Z
+exit_status: 0
+wall_s: 1059.9
