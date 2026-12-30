@@ -1,0 +1,4 @@
+# kill-and-resume test on T2_4 s=6 (UNSAT) and SAT detection on T2_4 s=7, depth 2
+timeout 3 python3 -I python/cube_resume.py T2_4_s6.cnf 4 2 res.jsonl scr <cadical> <drat-trim> 1 600   # killed after 3 cubes
+python3 -I python/cube_resume.py T2_4_s6.cnf 4 2 res.jsonl scr <cadical> <drat-trim> 4 600   # resumed: 3 skipped, 158 run -> ALL 161 CUBES VERIFIED UNSAT, exit 0
+python3 -I python/cube_resume.py T2_4_s7.cnf 4 2 res7.jsonl scr <cadical> <drat-trim> 4 600   # -> SOME CUBE SAT, exit 1 (52 SAT cubes)

@@ -12,5 +12,5 @@ Updated 2026-12-30 ~09:00 UTC by Claude (thread "Run the 90-day research plan").
   3. TAOCP 4A §7.1.2 not opened; confirm the printed value of C(T2_5) (Arul, plan week 8, optional).
   4. No human independent review yet (10 §5).
 - **Deliberately not done:** Q1 lower bounds; any P vs NP attempt; contacting anyone (GitHub mirror made at Arul's request, private); paper writing.
-- **Next task:** ROADMAP_90_DAYS.md week 1 (read L-006; resumable cube runner).
+- **Next task:** roadmap week 1 done except reading L-006 (fetch was rate-limited; retry). Weeks 2-4 run started 2026-12-30: resume with experiments/2027-01_T2_6_s10/command.txt (results.jsonl records finished cubes; check `grep -c VERIFIED`).
 - **Continuation prompt:** "Continue AI-MATH-LAB from research_state.md. Keep originals and gate files unchanged; use the 9 labels; no P vs NP claims."

@@ -1,0 +1,8 @@
+date: Wed Dec 30 04:37:09 UTC 2026
+Python 3.13.18
+pysat 1.9.dev28
+3.1.1
+drat-trim: git HEAD 2e3b2dc0ecf938addbd779d42877b6ed69d9a985
+cadical git 601d873c26b9061c6f35a5a39d59a18ed175010e
+Model name:                              Intel(R) Xeon(R) Processor @ 2.10GHz
+4
