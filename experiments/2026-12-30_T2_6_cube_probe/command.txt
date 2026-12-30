@@ -1,0 +1,2 @@
+# run from AI-MATH-LAB/. Base CNF = T2_6 at s = 10 written by python/t2_exact.py 6 10 (sha256 in summary.json)
+python3 -I python/cube_run2.py /tmp/t2_6/T2_6_s10.cnf 6 /tmp/c6probe <cadical> <drat-trim> 4 600 every:152

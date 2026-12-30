@@ -1,0 +1,5 @@
+2026-12-30 08:21-08:33 UTC. TIMING PROBE ONLY: 5 of 610 two-level cubes (every 152nd). Proves nothing about T2_6.
+All 5 sampled cubes UNSAT, drat-trim VERIFIED. Solve + check per cube: 0.3 s, 0.2 s, 201 s, 693 s, 705 s (mean ~320 s).
+Estimate for all 610 cubes: ~54 CPU-hours (~14 h on 4 cores), plus a resumable runner, because session restarts kill long runs.
+That would only test the unrefereed lower bound C(T2_6) >= 11 (literature L-003). Deciding C(T2_6) needs s = 11 and s = 12,
+which are expected to be far harder (L-005: s around 12 "sometimes a few days"; UNSAT harder than SAT).

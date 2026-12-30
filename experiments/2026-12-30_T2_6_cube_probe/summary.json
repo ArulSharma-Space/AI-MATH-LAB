@@ -1,0 +1,62 @@
+{
+ "cnf_sha256": "79f8b9336885639921dea4f75c7691637fead0ca67493d8bf4d2f3a422a71e5e",
+ "n": 6,
+ "cubes_total": 610,
+ "cubes_run": 5,
+ "complete": false,
+ "all_verified_unsat": true,
+ "results": [
+  {
+   "i": 0,
+   "cube": [
+    83,
+    171
+   ],
+   "solve_wall_s": 323.5,
+   "exit": 20,
+   "drat_wall_s": 381.7,
+   "drat": "VERIFIED"
+  },
+  {
+   "i": 152,
+   "cube": [
+    88,
+    183
+   ],
+   "solve_wall_s": 306.6,
+   "exit": 20,
+   "drat_wall_s": 386.7,
+   "drat": "VERIFIED"
+  },
+  {
+   "i": 304,
+   "cube": [
+    93,
+    195
+   ],
+   "solve_wall_s": 89.3,
+   "exit": 20,
+   "drat_wall_s": 111.6,
+   "drat": "VERIFIED"
+  },
+  {
+   "i": 456,
+   "cube": [
+    99,
+    179
+   ],
+   "solve_wall_s": 0.1,
+   "exit": 20,
+   "drat_wall_s": 0.2,
+   "drat": "VERIFIED"
+  },
+  {
+   "i": 608,
+   "cube": "[103] + 28 negations",
+   "solve_wall_s": 0.0,
+   "exit": 20,
+   "drat_wall_s": 0.2,
+   "drat": "VERIFIED"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{"i": 456, "cube": [99, 179], "solve_wall_s": 0.1, "exit": 20, "drat_wall_s": 0.2, "drat": "VERIFIED"}
+{"i": 608, "cube": "[103] + 28 negations", "solve_wall_s": 0.0, "exit": 20, "drat_wall_s": 0.2, "drat": "VERIFIED"}
+{"i": 304, "cube": [93, 195], "solve_wall_s": 89.3, "exit": 20, "drat_wall_s": 111.6, "drat": "VERIFIED"}
+{"i": 152, "cube": [88, 183], "solve_wall_s": 306.6, "exit": 20, "drat_wall_s": 386.7, "drat": "VERIFIED"}
+{"i": 0, "cube": [83, 171], "solve_wall_s": 323.5, "exit": 20, "drat_wall_s": 381.7, "drat": "VERIFIED"}
+PARTIAL OR NOT ALL VERIFIED

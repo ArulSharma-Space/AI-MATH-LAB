@@ -42,3 +42,18 @@
   grade: OPENED (abstract, Gate 3)
   date: 2026-12-30
   what_was_checked: already in Gate 3 (08 Q2); re-cited by L-003.
+- id: L-005
+  cite: "A. S. Kulikov, D. Pechenev, N. Slezkin, SAT-based circuit local improvement, MFCS 2022 (LIPIcs 241, 67) — full text"
+  url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol241-mfcs2022/LIPIcs.MFCS.2022.67/LIPIcs.MFCS.2022.67.pdf
+  grade: OPENED (via automated fetch and summary, 2026-12-30)
+  what_was_checked: >
+    No THR2 sizes for small n (only n = 12 circuits of size 31 and 29, upper bounds). On SAT feasibility it says
+    roughly: "for 7 <= s <= 12, this can (sometimes) be done in a few days; for s >= 13, this is out of reach",
+    and that proving non-existence usually takes much longer than finding a circuit.
+  consequence: "Certifying C(T2_6) = 13 needs s = 12 UNSAT: at the edge of what that paper calls feasible."
+- id: L-006
+  cite: "GitHub issue alexanderskulikov/circuit_improvement #13, 'are exact sizes known for six-input symmetric functions beyond those here?'"
+  url: https://github.com/alexanderskulikov/circuit_improvement/issues/13
+  grade: LOCATED (title only; page fetch rate-limited 3 times, not read)
+  date: 2026-12-30
+  consequence: "Someone asked exactly this question; the answer was not read. Read it before claiming anything about n = 6."
