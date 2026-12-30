@@ -1,0 +1,1 @@
+{"n": 4, "s": 3, "solver": "cadical153", "vars": 116, "clauses": 1460, "cnf_sha256": "91352eec5fc8cf51f31f0ad7753335fb6260bf2a7edbba1305be931e3fb995ec", "solve_s": 0.0, "status": "UNSAT", "proof_lines": 86}

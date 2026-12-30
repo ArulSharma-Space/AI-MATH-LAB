@@ -1,0 +1,1 @@
+{"n": 4, "s": 6, "solver": "glucose4", "vars": 340, "clauses": 7731, "cnf_sha256": "d766f1a9b233ccfaf626ddb6180aff7fc81ef1168a08c997fe90a825b659f950", "solve_s": 0.57, "status": "UNSAT", "proof_lines": 48913}

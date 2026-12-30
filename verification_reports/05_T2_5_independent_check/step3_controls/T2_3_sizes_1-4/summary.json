@@ -1,0 +1,41 @@
+{
+ "n": 3,
+ "sizes": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "verdicts": {
+  "1": {
+   "glucose4": "UNSAT_CERTIFIED",
+   "cadical153": "UNSAT_CERTIFIED"
+  },
+  "2": {
+   "glucose4": "UNSAT_CERTIFIED",
+   "cadical153": "UNSAT_CERTIFIED"
+  },
+  "3": {
+   "glucose4": "UNSAT_CERTIFIED",
+   "cadical153": "UNSAT_CERTIFIED"
+  },
+  "4": {
+   "glucose4": "SAT_VERIFIED",
+   "cadical153": "SAT_VERIFIED"
+  }
+ },
+ "status": {
+  "1": "UNSAT",
+  "2": "UNSAT",
+  "3": "UNSAT",
+  "4": "SAT"
+ },
+ "stopped": null,
+ "claims": [
+  "T2_3: per-size status {1: 'UNSAT', 2: 'UNSAT', 3: 'UNSAT', 4: 'SAT'}",
+  "upper bound: C(T2_3) <= 4 (circuit re-checked)",
+  "EXACT: C(T2_3) = 4 (every smaller size certified UNSAT)",
+  "lower bound from this run: C(T2_3) >= 4 (sizes 1..3 certified UNSAT)",
+  "certified UNSAT sizes: [1, 2, 3]; open sizes: []; sizes not run: []"
+ ]
+}

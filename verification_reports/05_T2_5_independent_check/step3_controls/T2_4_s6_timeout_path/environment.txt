@@ -1,0 +1,11 @@
+date_utc: 2026-12-30T12:49:52Z
+python: 3.13.18
+pysat: 1.9.dev28
+platform: Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39
+cpu: Model name: Intel(R) Xeon(R) Processor @ 2.10GHz
+nproc: 2
+circ_fixed.py sha256: 64fc32ffd148e86762f4d0c0afeca1c8d5d3a724da6c4360533cc58a71450397
+rup_check.py sha256: 32cd938d2ffc9f1d282ae8e36dd54014acc0b37f8df5b450bfb10db2ece8d401
+step3_pilot.py sha256: 6a558072e57440d2b8e24b2dcbf95223159d481cc5ed17406e3c1d6a55e7251b
+drat-trim: not used (rup_check.py)
+limits: timeout 0.5 s per solve, check timeout 1800 s, memory 4 GiB per worker

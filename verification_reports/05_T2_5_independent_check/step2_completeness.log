@@ -1,0 +1,25 @@
+loaded verification_reports/02b_round2_gate2_external/patches/circ_fixed.py sha256 64fc32ffd148e867 (matches recorded hash)
+loaded python/circ_gate2.py sha256 6669889b2945593b (matches recorded hash)
+loaded original/pvnp/circ.py sha256 de214b3c31e929c5 (matches recorded hash)
+loaded original/pvnp/grid.py sha256 3cc811eb7e3cfe4e (matches recorded hash)
+== A. CNF identity with the certified runs
+   {'s': 7, 'circ_fixed_sha256': 'f838816e4a7db97d5233fb8967ff319cd1f97769f7753fdab5777a0a73f850ac', 'circ_gate2_identical': True, 'recorded_sha256': 'f838816e4a7db97d5233fb8967ff319cd1f97769f7753fdab5777a0a73f850ac', 'matches_recorded': True, 'matches_repo_cnf_file': True}
+   {'s': 8, 'circ_fixed_sha256': 'e3f584d713d67b47fb6f13a0725c8d0d366c7676f3aeaca64046f0e4aed56d4a', 'circ_gate2_identical': True, 'recorded_sha256': 'e3f584d713d67b47fb6f13a0725c8d0d366c7676f3aeaca64046f0e4aed56d4a', 'matches_recorded': True, 'matches_repo_cnf_file': True}
+   {'s': 9, 'circ_fixed_sha256': '852d40b7df94d821c059b3fa175dcd0e63bf1edea855aa20c37c894f2a53ef5c', 'circ_gate2_identical': True}
+   {'s': 10, 'circ_fixed_sha256': '592df14e1013c497484b767984539e4e6af4e2c3e723b09e7218cdf74208a471', 'circ_gate2_identical': True, 'recorded_sha256': '592df14e1013c497484b767984539e4e6af4e2c3e723b09e7218cdf74208a471', 'matches_recorded': True}
+== B. exactly-one encoding (CardEnc.equals, encoding=1)
+   all one-hot assignments satisfiable: True | zero/two-hot rejected: True | lengths [10, 15, 21, 28, 36, 45, 55, 66, 78, 91, 105]
+== C. completeness: normalise rewritten T2_5 circuits, then force them into the real CNF
+   F1 solver-found 10 gates (T2_5_s10.json): 200/200 normalised rewrites pass (function, 6 constraints, CNF accepts)
+   F2 running sum, 10 gates: 200/200 normalised rewrites pass (function, 6 constraints, CNF accepts)
+   F3 half adders, 10 gates: 200/200 normalised rewrites pass (function, 6 constraints, CNF accepts)
+   F4 grid.py build(5,2), 11 gates: 200/200 normalised rewrites pass (function, 6 constraints, CNF accepts)
+== C2. random circuits on 5 inputs (symmetric flag off, own CNF each)
+   80/80 random circuits pass; sizes {3: 23, 4: 12, 5: 22, 6: 11, 7: 5, 8: 7}
+== D. controls: the test must be able to fail
+   original strict rule rejects 600/600 correctly normalised 10-gate circuits
+   skipping the sort: CNF rejects 539/600; skipping the relabel: rejects 489/600
+   CNF verdict vs direct constraint check, on all 1200 control circuits: 0 disagreements
+== E. the cube split used for s = 9 (experiments/2026-12-30_T2_5_cubes/)
+   {'gate1_selector_vars': [46, 60, 15], 'cubes_are_exactly_these': True, 'every_assignment_in_some_cube': True, 'base_cnf_is_circ_fixed_s9': True, 'logged_verified': 16, 'cubes': 16, 'proofs_in_repo': False}
+VERDICT: PASS  (wall 2.6 s)

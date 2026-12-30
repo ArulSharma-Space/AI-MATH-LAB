@@ -1,0 +1,173 @@
+{
+ "A_cnf_identity": [
+  {
+   "s": 7,
+   "circ_fixed_sha256": "f838816e4a7db97d5233fb8967ff319cd1f97769f7753fdab5777a0a73f850ac",
+   "circ_gate2_identical": true,
+   "recorded_sha256": "f838816e4a7db97d5233fb8967ff319cd1f97769f7753fdab5777a0a73f850ac",
+   "matches_recorded": true,
+   "matches_repo_cnf_file": true
+  },
+  {
+   "s": 8,
+   "circ_fixed_sha256": "e3f584d713d67b47fb6f13a0725c8d0d366c7676f3aeaca64046f0e4aed56d4a",
+   "circ_gate2_identical": true,
+   "recorded_sha256": "e3f584d713d67b47fb6f13a0725c8d0d366c7676f3aeaca64046f0e4aed56d4a",
+   "matches_recorded": true,
+   "matches_repo_cnf_file": true
+  },
+  {
+   "s": 9,
+   "circ_fixed_sha256": "852d40b7df94d821c059b3fa175dcd0e63bf1edea855aa20c37c894f2a53ef5c",
+   "circ_gate2_identical": true
+  },
+  {
+   "s": 10,
+   "circ_fixed_sha256": "592df14e1013c497484b767984539e4e6af4e2c3e723b09e7218cdf74208a471",
+   "circ_gate2_identical": true,
+   "recorded_sha256": "592df14e1013c497484b767984539e4e6af4e2c3e723b09e7218cdf74208a471",
+   "matches_recorded": true
+  }
+ ],
+ "B_exactly_one": [
+  {
+   "gate": 0,
+   "list_length": 10,
+   "every_one_hot_sat": true,
+   "zero_hot_unsat": true,
+   "two_hot_unsat": true
+  },
+  {
+   "gate": 1,
+   "list_length": 15,
+   "every_one_hot_sat": true,
+   "zero_hot_unsat": true,
+   "two_hot_unsat": true
+  },
+  {
+   "gate": 2,
+   "list_length": 21,
+   "every_one_hot_sat": true,
+   "zero_hot_unsat": true,
+   "two_hot_unsat": true
+  },
+  {
+   "gate": 3,
+   "list_length": 28,
+   "every_one_hot_sat": true,
+   "zero_hot_unsat": true,
+   "two_hot_unsat": true
+  },
+  {
+   "gate": 4,
+   "list_length": 36,
+   "every_one_hot_sat": true,
+   "zero_hot_unsat": true,
+   "two_hot_unsat": true
+  },
+  {
+   "gate": 5,
+   "list_length": 45,
+   "every_one_hot_sat": true,
+   "zero_hot_unsat": true,
+   "two_hot_unsat": true
+  },
+  {
+   "gate": 6,
+   "list_length": 55,
+   "every_one_hot_sat": true,
+   "zero_hot_unsat": true,
+   "two_hot_unsat": true
+  },
+  {
+   "gate": 7,
+   "list_length": 66,
+   "every_one_hot_sat": true,
+   "zero_hot_unsat": true,
+   "two_hot_unsat": true
+  },
+  {
+   "gate": 8,
+   "list_length": 78,
+   "every_one_hot_sat": true,
+   "zero_hot_unsat": true,
+   "two_hot_unsat": true
+  },
+  {
+   "gate": 9,
+   "list_length": 91,
+   "every_one_hot_sat": true,
+   "zero_hot_unsat": true,
+   "two_hot_unsat": true
+  },
+  {
+   "gate": 10,
+   "list_length": 105,
+   "every_one_hot_sat": true,
+   "zero_hot_unsat": true,
+   "two_hot_unsat": true
+  }
+ ],
+ "C_completeness": [
+  {
+   "family": "F1 solver-found 10 gates (T2_5_s10.json)",
+   "gates": 10,
+   "rewrites": 200,
+   "all_three_checks_pass": 200
+  },
+  {
+   "family": "F2 running sum, 10 gates",
+   "gates": 10,
+   "rewrites": 200,
+   "all_three_checks_pass": 200
+  },
+  {
+   "family": "F3 half adders, 10 gates",
+   "gates": 10,
+   "rewrites": 200,
+   "all_three_checks_pass": 200
+  },
+  {
+   "family": "F4 grid.py build(5,2), 11 gates",
+   "gates": 11,
+   "rewrites": 200,
+   "all_three_checks_pass": 200
+  }
+ ],
+ "C2_random": {
+  "circuits": 80,
+  "pass": 80,
+  "sizes": {
+   "8": 7,
+   "5": 22,
+   "4": 12,
+   "7": 5,
+   "6": 11,
+   "3": 23
+  }
+ },
+ "D_controls": {
+  "strict_rule_rejections": 600,
+  "strict_rule_tested": 600,
+  "nosort_rejections": 539,
+  "norelabel_rejections": 489,
+  "mutant_tested": 1200,
+  "cnf_vs_predicate_disagreements": 0,
+  "examples": []
+ },
+ "E_cube_cover": {
+  "gate1_selector_vars": [
+   46,
+   60,
+   15
+  ],
+  "cubes_are_exactly_these": true,
+  "every_assignment_in_some_cube": true,
+  "base_cnf_is_circ_fixed_s9": true,
+  "logged_verified": 16,
+  "cubes": 16,
+  "proofs_in_repo": false
+ },
+ "verdict": "PASS",
+ "wall_s": 2.6
+}

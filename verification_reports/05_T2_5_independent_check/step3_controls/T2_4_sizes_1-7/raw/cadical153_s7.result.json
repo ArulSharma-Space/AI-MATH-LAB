@@ -1,0 +1,1 @@
+{"n": 4, "s": 7, "solver": "cadical153", "vars": 448, "clauses": 11689, "cnf_sha256": "357034a92e5c00fdd446815e8baccbcb5673c34ac83dba4b0d4e476e3003cf72", "solve_s": 0.27, "status": "SAT"}

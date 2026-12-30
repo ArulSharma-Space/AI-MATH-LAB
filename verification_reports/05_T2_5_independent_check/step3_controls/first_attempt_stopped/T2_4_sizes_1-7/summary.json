@@ -1,0 +1,32 @@
+{
+ "n": 4,
+ "sizes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "verdicts": {
+  "1": {
+   "glucose4": "UNSAT_CERTIFIED",
+   "cadical153": "UNSAT_CERTIFIED"
+  },
+  "2": {
+   "glucose4": "UNSAT_PROOF_REJECTED"
+  }
+ },
+ "status": {
+  "1": "UNSAT",
+  "2": "OPEN"
+ },
+ "stopped": "glucose4_s2: UNSAT_PROOF_REJECTED",
+ "claims": [
+  "T2_4: per-size status {1: 'UNSAT', 2: 'OPEN'}",
+  "STOPPED: glucose4_s2: UNSAT_PROOF_REJECTED. Nothing below may be cited until this is explained.",
+  "lower bound from this run: C(T2_4) >= 2 (sizes 1..1 certified UNSAT)",
+  "certified UNSAT sizes: [1]; open sizes: [2]; sizes not run: []"
+ ]
+}

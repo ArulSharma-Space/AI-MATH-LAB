@@ -1,0 +1,19 @@
+{
+ "n": 4,
+ "sizes": [
+  6
+ ],
+ "verdicts": {
+  "6": {
+   "cadical153": "UNKNOWN"
+  }
+ },
+ "status": {
+  "6": "OPEN"
+ },
+ "stopped": null,
+ "claims": [
+  "T2_4: per-size status {6: 'OPEN'}",
+  "certified UNSAT sizes: []; open sizes: [6]; sizes not run: [1, 2, 3, 4, 5]"
+ ]
+}

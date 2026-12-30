@@ -1,0 +1,9 @@
+start 2026-12-30T12:43:34Z
+glucose4_s1 start 2026-12-30T12:43:34Z end 2026-12-30T12:43:34Z exit 0 wall 0.1s -> UNSAT_CERTIFIED: rup_check.py: input refuted by unit propagation; vars=16 clauses=60 cnf_sha256=27f8c5fe46b839ce solve_s=0.0 proof_lines=0
+cadical153_s1 start 2026-12-30T12:43:34Z end 2026-12-30T12:43:34Z exit 0 wall 0.1s -> UNSAT_CERTIFIED: rup_check.py: input refuted by unit propagation; vars=16 clauses=60 cnf_sha256=27f8c5fe46b839ce solve_s=0.0 proof_lines=20
+glucose4_s2 start 2026-12-30T12:43:34Z end 2026-12-30T12:43:34Z exit 0 wall 0.1s -> UNSAT_PROOF_REJECTED: rup_check.py: lemma 1 is neither RUP nor RAT: [-20]...; vars=38 clauses=208 cnf_sha256=d67b5548a434bbe1 solve_s=0.0 proof_lines=121
+end 2026-12-30T12:43:34Z
+T2_3: per-size status {1: 'UNSAT', 2: 'OPEN'}
+STOPPED: glucose4_s2: UNSAT_PROOF_REJECTED. Nothing below may be cited until this is explained.
+lower bound from this run: C(T2_3) >= 2 (sizes 1..1 certified UNSAT)
+certified UNSAT sizes: [1]; open sizes: [2]; sizes not run: []
