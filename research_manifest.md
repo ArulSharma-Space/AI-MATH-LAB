@@ -53,8 +53,8 @@
 - `experiments/2026-12-30_lean_T2/stdout.txt` bef60d4b02eb678b0103b232ebe929ec72eca1f69824479e77009e011ac6df49
 - `experiments/2027-01_T2_6_s10/command.txt` af5f6de287a2e3b29ff5597857fe9c3fd5b2949c6736bb67fbb626da0ecd6208
 - `experiments/2027-01_T2_6_s10/environment.txt` 05b58db10a6ea05dd5a209af2c1a32f109c8b892544733398e4eaa33a3352476
-- `experiments/2027-01_T2_6_s10/meta.txt` beed2202cf2b19a0048e5982d0683616c816aed22baa0174a263b320825b447e
-- `experiments/2027-01_T2_6_s10/results.jsonl` 20fa064eff1ddb24437ed4dca129a54357a74d57a87e198bf34241271aec6f27
+- `experiments/2027-01_T2_6_s10/meta.txt` a0c242b8353930a717532729e6a19b1af9704a648e00a742b8c9ade50eae5d32
+- `experiments/2027-01_T2_6_s10/results.jsonl` 750b1d7b53951cb3e12910a175c985b5355794e2a8ee934f8668b8ae79cec663
 - `goldbach/DIRECTIVE.md` 86839bc7dfa837e82d58a925b48f7aca89b2afb1c2327f0fda4a5935a1b4bc24
 - `goldbach/README.md` 33d479777842eaaae47bcd189d0bf4ae0137397fb435296f71cc6cfc330c4210
 - `goldbach/S01_landscape_assessment.md` e64c846878a7f8bc7442a18a96ecefd29ddf4585467167fad24982e7c48c769f
@@ -83,7 +83,7 @@
 - `python/cube_run.py` 3d7e4506bb9f3f13498236f4324b9b7ae4a74fbaff9f1c9fa55d988921ccbd89
 - `python/cube_run2.py` 3c4ea071ca5adadba1e752343c36d68802e154d1e953def462b3b0c581ce6345
 - `python/t2_exact.py` c84f8c77406e529c7e2c441646f96a3bafca9f413952e15ae38e8b2fe4a3abc7
-- `research_state.md` 496751b997819e4ddae497a6c9758c76d9b9a4851f24a53fd6b5be982a551300
+- `research_state.md` 7b49d827953b5b0b2d9fb78a447a75d13d558a197a21377ee7f09e7822892f29
 - `verification_reports/00_MASTER_README.md` 40afe70b63014d0d4c55bb85f43e14309f286f7fa4a30c270861e3000243ef4e
 - `verification_reports/00_pre_directive_round2_audit/00_README.md` 98078ff7e7c17f8c9f1386d7641e8cec156cb557a44ee2ba05ec5fa1790d1995
 - `verification_reports/00_pre_directive_round2_audit/01_CLAIM_REGISTER.md` 9b53589939c02bd5bcd00cf6baec2f9e77b6c568af823aa645141cd44822e499
