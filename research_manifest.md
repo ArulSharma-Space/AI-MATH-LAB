@@ -1,14 +1,15 @@
 # research_manifest.md: sha256 of every file outside original/ in this repository (see original/SHA256SUMS).
 
 - `.gitignore` adc640a4c4304ec898122ca05ddf7d6708eb09bc4ad7cdad33bb3ca3ddd3f3bc
-- `CHANGELOG.md` 1243be68b04ec77e758f790911c68fb2a25b8a22a46fb3fc7a94c0a8b93697be
+- `CHANGELOG.md` 7df7e875ffd7afbc84ff145de80473de977c30531dfbb6e4dfd193bb34c0a3da
 - `CITATION.cff` 52d3febe987cda88464db78b84100e5f3fee009cf0d15ac4294f0ca69195a187
-- `README.md` 10df7985a9a26c9eb6c21adebf0a55fc4029702fbc82ef9225b31c8c45eb58c1
+- `README.md` 77efe9cc16c5c1c1df1bc6f0eb0634e2e46a60f96a53e26b0826ed7a1315fd36
 - `ROADMAP_90_DAYS.md` 3dd58361da9b6cbf38595145cc81a05dd86e9f371406e5224abb6b08d97818d6
 - `check.sh` 83e0fc816d4abfbcb995c409429553523a6cfd33602ac52490a7348ed241058a
 - `claims/CHANGELOG.md` e12da44e72e5206ce5ef641647a0951c7153860b5cb00636fbbfc47535446ff7
 - `claims/claims.yaml` cdd3c6ede91b69c61a06122bc8918a430cfdb975ce8ad03ccb516679017322f0
 - `contribution_log/2026-12-30.md` a770d20c58018103252859312ce4154a627adb32efaf9f32c02d1fa06c05e846
+- `contribution_log/2027-01-02.md` d619490d54c71e12b0ad6b4228aae2799d69f23a76a77021dfd7ddee91de8c50
 - `experiments/2026-12-30_T2_5_cubes/command.txt` 763efdad2c4522f7cee6a4a793f39f8696544e9a79e84f3c7d8a7bccf59bda66
 - `experiments/2026-12-30_T2_5_cubes/environment.txt` 05b58db10a6ea05dd5a209af2c1a32f109c8b892544733398e4eaa33a3352476
 - `experiments/2026-12-30_T2_5_cubes/log.txt` f2eb88c83f471a4e497d2dad43778eb29e49049c5734d1ddb7580985a55c8796
@@ -54,6 +55,21 @@
 - `experiments/2027-01_T2_6_s10/environment.txt` 05b58db10a6ea05dd5a209af2c1a32f109c8b892544733398e4eaa33a3352476
 - `experiments/2027-01_T2_6_s10/meta.txt` beed2202cf2b19a0048e5982d0683616c816aed22baa0174a263b320825b447e
 - `experiments/2027-01_T2_6_s10/results.jsonl` 20fa064eff1ddb24437ed4dca129a54357a74d57a87e198bf34241271aec6f27
+- `goldbach/DIRECTIVE.md` 86839bc7dfa837e82d58a925b48f7aca89b2afb1c2327f0fda4a5935a1b4bc24
+- `goldbach/README.md` 33d479777842eaaae47bcd189d0bf4ae0137397fb435296f71cc6cfc330c4210
+- `goldbach/S01_landscape_assessment.md` e64c846878a7f8bc7442a18a96ecefd29ddf4585467167fad24982e7c48c769f
+- `goldbach/S02_minor_arc_residual.md` 385116671b09bfadc416a8ed54f91ae5bfb3ffe83f99dc41ef16031349bc2fa2
+- `goldbach/experiments/2027-01-02_S01_verify_scan/command.txt` b390bc9d3c38e588620ac57a6c7da9ff9388f0c36de117b7a8694fa8ae4b06f9
+- `goldbach/experiments/2027-01-02_S01_verify_scan/environment.txt` d80971fc9c2b600b42c23d1ef3c67ceeecf5290d63ef9309042abad0e65c25ac
+- `goldbach/experiments/2027-01-02_S01_verify_scan/meta.txt` 5dcfdd6bb249a43d817ba62870106544e57d97caf311c02575641a14a4ce2a1f
+- `goldbach/experiments/2027-01-02_S01_verify_scan/stdout.txt` d975b6b1bf334ae134858924b39ca0d516d732c12318b0ffee45c40e0fb8aa7a
+- `goldbach/experiments/2027-01-02_S02_residual_probe/command.txt` 4cc74e8026bd899115aa6181b57cafe3cf8fd72e3d734c75442574b31ae32000
+- `goldbach/experiments/2027-01-02_S02_residual_probe/environment.txt` d80971fc9c2b600b42c23d1ef3c67ceeecf5290d63ef9309042abad0e65c25ac
+- `goldbach/experiments/2027-01-02_S02_residual_probe/meta.txt` 3abf33fe3b4fabf96182f9b848639090eb83c8aac2518d88bfcbfb928a3ced5f
+- `goldbach/experiments/2027-01-02_S02_residual_probe/stdout.txt` 93b8ac0f4254f68c032ca793bf43ca4cb753773984e98ce6980ef7aed547c494
+- `goldbach/experiments/2027-01-02_S02_residual_probe/summary.json` ab1ed17aba29cb11dc8e54463ee0da3cfa69e42187201e22e8fde9426c7fa0d6
+- `goldbach/python/residual_probe.py` a51148625cbd86f8d092977e57363f6f2eba60c3b1109bc197190cc3a58c9f95
+- `goldbach/python/verify_scan.py` 9f4223dacec033947b96ff4a3fc97b6dbfa570400973b09846765e43c2825edc
 - `lean/T2Circuits.lean` bfd88ded165afafe59ce119d31bb5efb710d51de036be601be8f6071747edce2
 - `lean/lean-toolchain` 8fb7c58358b1b6d48fcc33c9b1346e0b3e1e0fca517e1e3c0f8d36860b75c205
 - `literature/sources.yaml` 195155efef00b4dda9c06bb80c9ced9f3b7d9b415cce2a72ad995ab7a0705280

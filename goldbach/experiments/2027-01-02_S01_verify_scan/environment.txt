@@ -1,0 +1,6 @@
+date: Sat Jan  2 02:17:21 UTC 2027
+Python 3.13.18
+numpy 2.5.3
+scipy 1.18.1
+Model name: Cortex-A78 (aarch64), 2 cores
+RAM: 8 GB (memory cgroup limit about 6.3 GB)

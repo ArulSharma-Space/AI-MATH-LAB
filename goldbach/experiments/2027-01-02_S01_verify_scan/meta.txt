@@ -1,0 +1,4 @@
+run 2027-01-02 02:27 UTC, exit 0.
+Result: every even n in [4, 10^8] is a sum of two primes; largest least Goldbach prime 1093 (first at n = 60,119,912);
+G(n) vs Hardy-Littlewood table as in S01 §C O5. Identical to the output of the original chat run (S01 §F).
+A finite check inside the range verified in the literature (4*10^18); proves nothing beyond 10^8.
