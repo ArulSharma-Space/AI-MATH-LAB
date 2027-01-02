@@ -1,3 +1,4 @@
 started Wed Dec 30 12:42:18 UTC 2026
 2027-01-02 01:04-01:55 UTC session: resumed from 0; 13/610 cubes VERIFIED UNSAT so far, none SAT. Mean solve+check ~620 s per cube for the first (hardest) cubes; estimate ~15-20 h of 4-core time in total.
 2027-01-02 02:40-06:55 UTC (extra run on request, interrupted once ~02:50-06:02): 30/610 VERIFIED, none SAT.
+2027-01-02 07:22 UTC: 36/610 VERIFIED, none SAT. Cubes 16-35 average ~18 min each (solve + check), ~12 cubes/hour on 4 cores.
