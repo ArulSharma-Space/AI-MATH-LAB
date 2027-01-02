@@ -54,7 +54,7 @@
 - `experiments/2027-01_T2_6_s10/command.txt` af5f6de287a2e3b29ff5597857fe9c3fd5b2949c6736bb67fbb626da0ecd6208
 - `experiments/2027-01_T2_6_s10/environment.txt` 05b58db10a6ea05dd5a209af2c1a32f109c8b892544733398e4eaa33a3352476
 - `experiments/2027-01_T2_6_s10/meta.txt` f87a7b55e763191804cd26099702deaed4a8f8f5e8c6623b5355dbc5b1a935f0
-- `experiments/2027-01_T2_6_s10/results.jsonl` 1eadb97b38208a0fb7a4954fae5f1655be048c0fa1b37f27b380657e38e85748
+- `experiments/2027-01_T2_6_s10/results.jsonl` da3a5a79dd40df1b0892f724fffe0d67e8ae9dc32b166af6eb7f4a34ecfc8415
 - `goldbach/DIRECTIVE.md` 86839bc7dfa837e82d58a925b48f7aca89b2afb1c2327f0fda4a5935a1b4bc24
 - `goldbach/README.md` 33d479777842eaaae47bcd189d0bf4ae0137397fb435296f71cc6cfc330c4210
 - `goldbach/S01_landscape_assessment.md` e64c846878a7f8bc7442a18a96ecefd29ddf4585467167fad24982e7c48c769f
@@ -83,7 +83,7 @@
 - `python/cube_run.py` 3d7e4506bb9f3f13498236f4324b9b7ae4a74fbaff9f1c9fa55d988921ccbd89
 - `python/cube_run2.py` 3c4ea071ca5adadba1e752343c36d68802e154d1e953def462b3b0c581ce6345
 - `python/t2_exact.py` c84f8c77406e529c7e2c441646f96a3bafca9f413952e15ae38e8b2fe4a3abc7
-- `research_state.md` e7cc3a15e4b1d4dff3d8020cd6b29666daaa4e3ce07d3b82383c959ff9ca54a8
+- `research_state.md` 778fac5720b9db0f560d6d61ca4bbebbe6c4546cebf6bbae5258ae05f063fbc5
 - `verification_reports/00_MASTER_README.md` 40afe70b63014d0d4c55bb85f43e14309f286f7fa4a30c270861e3000243ef4e
 - `verification_reports/00_pre_directive_round2_audit/00_README.md` 98078ff7e7c17f8c9f1386d7641e8cec156cb557a44ee2ba05ec5fa1790d1995
 - `verification_reports/00_pre_directive_round2_audit/01_CLAIM_REGISTER.md` 9b53589939c02bd5bcd00cf6baec2f9e77b6c568af823aa645141cd44822e499
