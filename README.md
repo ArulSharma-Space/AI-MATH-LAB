@@ -6,6 +6,8 @@
 > It records what was checked, how, and with what result. Every claim carries one status label
 > (below), and every computational claim points to a reproducible experiment folder.
 
+A separate, self-contained track on Goldbach's conjecture lives in [`goldbach/`](goldbach/README.md). It claims no proof and is not part of the claim registry below.
+
 Maintainer: Arul Sharma (student). Most code and documents were written by an AI assistant (Claude, Anthropic) and audited in stages; see `contribution_log/`. Nothing here has yet had an independent human review.
 
 ---
@@ -47,6 +49,7 @@ PROVED · FORMALLY VERIFIED · EXPERIMENTALLY TESTED · KNOWN RESULT · POTENTIA
 ├── python/                audited code: SAT encoding (circ_gate2.py), drivers (t2_exact.py, cube_run.py)
 ├── lean/                  Lean 4 sources (toolchain pinned in lean-toolchain)
 ├── experiments/           one folder per run: command.txt, environment.txt, raw output, certificates
+├── goldbach/              separate track: Goldbach's conjecture (no proof claimed); see goldbach/README.md
 ├── claims/                claim registry (YAML) and its changelog
 ├── literature/            sources.yaml, each graded OPENED / LOCATED / UNVERIFIED
 ├── open_questions/        status of open questions Q1–Q4

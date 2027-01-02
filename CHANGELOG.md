@@ -12,3 +12,4 @@
 - Added ROADMAP_90_DAYS.md (13-week task list to 2027-03-29).
 - Added python/cube_resume.py (resumable cube runner; kill-and-resume and SAT-detection tests in experiments/2026-12-30_cube_resume_test/). Started the T2_6 s = 10 run (roadmap weeks 2-4).
 - 2027-01-02: T2_6 s = 10 run resumed (13/610 cubes VERIFIED). Started verification_reports/05_gate2_reconciliation_DRAFT.md.
+- 2027-01-02: New separate track `goldbach/` on Goldbach's conjecture (no proof claimed, not in the claim registry): Session 1 landscape report with its sources, Session 2 write-up on the minor-arc residual, two reproducible experiments (even n ≤ 10⁸ and ≤ 2²⁶). Files outside `goldbach/` touched: README.md (two pointer lines), this changelog, contribution_log/2027-01-02.md, research_manifest.md.

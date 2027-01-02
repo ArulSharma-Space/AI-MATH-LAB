@@ -1,0 +1,7 @@
+run 2027-01-02 02:24 UTC, exit 0, 32.2 s.
+Earlier attempt at the same size (02:18 UTC) was killed by the memory limit at the circle-method step (about 6.3 GB).
+The script was changed to keep only the major-arc bins of the largest level; on a 2^16 test run the changed script
+reproduced the first version's circle-method numbers exactly (checked in the session). Only the successful run is kept.
+Built-in checks passed: FFT counts exact (max rounding error 7e-10), equal to direct counts at 23 points,
+R(n) within 3.3e-10 relative of direct sums, Parseval to 3e-14, all S01 G(n) table values reproduced.
+A finite computation for n <= 2^26; proves nothing about larger n.
