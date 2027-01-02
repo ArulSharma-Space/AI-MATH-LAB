@@ -12,6 +12,7 @@ Checksums for every file in this folder: `SHA256SUMS`.
 | 02b | `02b_round2_gate2_external/` | A second, independent Gate 2 produced in Arul's other chat, uploaded 2026-12-30 (complete bundle: docs, scripts, runs, patches, Lean work, verification logs). Includes the identified "missing earlier review" (`00_EARLIER_REVIEW_EXTRACT.md`) and errata E-1…E-9 | other chat |
 | 03 | `03_round2_gate3/` | Gate 3: paper assessment (no paper yet), open questions Q1–Q4, learning roadmap, this lab's design, 90-day plan, feasibility audit | this project |
 | 04 | `04_NR-01_ED_tsorter/` | Narrow-lemma review NR-01: t-sorter query lower bound for Element Distinctness | this project |
+| 05 | `05_gate2_reconciliation_DRAFT.md` | Comparison of 02 and 02b, verdict by verdict (draft, in progress) | this lab |
 
 ## How 02 and 02b relate
 

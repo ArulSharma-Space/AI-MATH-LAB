@@ -1,7 +1,7 @@
 # research_manifest.md: sha256 of every file outside original/ in this repository (see original/SHA256SUMS).
 
 - `.gitignore` adc640a4c4304ec898122ca05ddf7d6708eb09bc4ad7cdad33bb3ca3ddd3f3bc
-- `CHANGELOG.md` 162ccfbd38b4ee36fe15d391528e4f9c5faa473b9632713672f0aafe80b44397
+- `CHANGELOG.md` 1243be68b04ec77e758f790911c68fb2a25b8a22a46fb3fc7a94c0a8b93697be
 - `CITATION.cff` 52d3febe987cda88464db78b84100e5f3fee009cf0d15ac4294f0ca69195a187
 - `README.md` 10df7985a9a26c9eb6c21adebf0a55fc4029702fbc82ef9225b31c8c45eb58c1
 - `ROADMAP_90_DAYS.md` 3dd58361da9b6cbf38595145cc81a05dd86e9f371406e5224abb6b08d97818d6
@@ -52,7 +52,8 @@
 - `experiments/2026-12-30_lean_T2/stdout.txt` bef60d4b02eb678b0103b232ebe929ec72eca1f69824479e77009e011ac6df49
 - `experiments/2027-01_T2_6_s10/command.txt` af5f6de287a2e3b29ff5597857fe9c3fd5b2949c6736bb67fbb626da0ecd6208
 - `experiments/2027-01_T2_6_s10/environment.txt` 05b58db10a6ea05dd5a209af2c1a32f109c8b892544733398e4eaa33a3352476
-- `experiments/2027-01_T2_6_s10/meta.txt` be9159861fb1ed0a23167e685f9b487b5cf7c45bc6178895ef2cd0592a48f186
+- `experiments/2027-01_T2_6_s10/meta.txt` beed2202cf2b19a0048e5982d0683616c816aed22baa0174a263b320825b447e
+- `experiments/2027-01_T2_6_s10/results.jsonl` 20fa064eff1ddb24437ed4dca129a54357a74d57a87e198bf34241271aec6f27
 - `lean/T2Circuits.lean` bfd88ded165afafe59ce119d31bb5efb710d51de036be601be8f6071747edce2
 - `lean/lean-toolchain` 8fb7c58358b1b6d48fcc33c9b1346e0b3e1e0fca517e1e3c0f8d36860b75c205
 - `literature/sources.yaml` 195155efef00b4dda9c06bb80c9ced9f3b7d9b415cce2a72ad995ab7a0705280
@@ -66,7 +67,7 @@
 - `python/cube_run.py` 3d7e4506bb9f3f13498236f4324b9b7ae4a74fbaff9f1c9fa55d988921ccbd89
 - `python/cube_run2.py` 3c4ea071ca5adadba1e752343c36d68802e154d1e953def462b3b0c581ce6345
 - `python/t2_exact.py` c84f8c77406e529c7e2c441646f96a3bafca9f413952e15ae38e8b2fe4a3abc7
-- `research_state.md` 6ef66cd44992c35a0ef655de64ae130e7ef194dd3affd442dfcfc7b1161a3988
+- `research_state.md` 496751b997819e4ddae497a6c9758c76d9b9a4851f24a53fd6b5be982a551300
 - `verification_reports/00_MASTER_README.md` 40afe70b63014d0d4c55bb85f43e14309f286f7fa4a30c270861e3000243ef4e
 - `verification_reports/00_pre_directive_round2_audit/00_README.md` 98078ff7e7c17f8c9f1386d7641e8cec156cb557a44ee2ba05ec5fa1790d1995
 - `verification_reports/00_pre_directive_round2_audit/01_CLAIM_REGISTER.md` 9b53589939c02bd5bcd00cf6baec2f9e77b6c568af823aa645141cd44822e499
@@ -286,5 +287,6 @@
 - `verification_reports/04_NR-01_ED_tsorter/experiments/tsorter_game.out` a86061292001ed69d22697d78e570fc503093d46b5b3572c3be4d359f9f279f1
 - `verification_reports/04_NR-01_ED_tsorter/experiments/tsorter_game.py` d42a7738e5b40a6c98303f83e4c7147600d45ae79e6e2e1eff4a41a16ee5abbc
 - `verification_reports/04_NR-01_ED_tsorter/originals_check.sha256` 6a1c901535338564f0ba5ab787cc7eeb25f86fdf2347efcbf9bab39aa4ec527f
-- `verification_reports/README.md` b7466cffffbd9458f1c547f0a65650242a41214a0718b2bab7705e0d1bac7c57
-- `verification_reports/SHA256SUMS` bcebec9f785d9c6a1ba1f41ccca96a8b6a1b7b6cea1fd7a67e8ac047f65140df
+- `verification_reports/05_gate2_reconciliation_DRAFT.md` b015522cee97810fb1b5a35520b12801ebc8ff2a0f54b8bed97ae7479a904e93
+- `verification_reports/README.md` 9022a97080651c315ab64e68bbf8a81cbdc71636a4c470c57c2c06c8bb5be958
+- `verification_reports/SHA256SUMS` 9ec9806727d4b22da3591886f5bb258ba654adb17ba345bd92a02c2fec23ef3a
